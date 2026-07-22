@@ -7,11 +7,12 @@
 
 [node name="Backpack" parent="." unique_id=526599056 instance=ExtResource("1_uu6xs")]
 unique_name_in_owner = true
-position = Vector2(-261, 0)
+position = Vector2(-1, 2)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2101014430]
+position = Vector2(433, 197)
 
 [node name="Components" type="Node" parent="." unique_id=911332315]
 
 [node name="Component 1" parent="Components" unique_id=1624021896 instance=ExtResource("2_r0du0")]
-position = Vector2(292, -81)
+position = Vector2(784, 101)
