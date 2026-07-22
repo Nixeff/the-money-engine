@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cslr8rhxmguos"]
+
+[ext_resource type="PackedScene" uid="uid://b8r362ed6k1y7" path="res://Backpack.tscn" id="1_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://ca0bvdk6khdwa" path="res://Component 1.tscn" id="2_r0du0"]
+
+[node name="Node2D" type="Node2D" unique_id=1031254292]
+
+[node name="Backpack" parent="." unique_id=526599056 instance=ExtResource("1_uu6xs")]
+position = Vector2(204, 265)
+
+[node name="Component 1" parent="." unique_id=1624021896 instance=ExtResource("2_r0du0")]
+position = Vector2(525, 178)
