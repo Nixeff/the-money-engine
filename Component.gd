@@ -13,7 +13,9 @@ func _ready() -> void:
 	place(0,0)
 
 func _process(delta: float) -> void:
-	place(0,0)
+	
+	if Input.is_mouse_button_pressed(1): #press mouse button 1 (left mouse button)
+		place(0,0)
 
 func place(toX, toY):
 	var mousePos = BPTileMap.getMousePos()
