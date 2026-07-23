@@ -1,7 +1,7 @@
 extends Node2D
 
 var time = 10
-const event = preload("res://Event.tscn")
+const event = preload("res://Events/Event.tscn")
 
 func _ready() -> void:
 	spawn_event()
