@@ -1,4 +1,4 @@
-extends "res://Event_Base.gd"
+extends "res://Events/Event_Base.gd"
 
 func _ready() -> void:
 	time = 5

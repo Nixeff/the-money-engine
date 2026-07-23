@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ca0bvdk6khdwa"]
 
-[ext_resource type="Script" uid="uid://bm42p0t0ikeq2" path="res://component_1.gd" id="1_tw6u5"]
+[ext_resource type="Script" uid="uid://bm42p0t0ikeq2" path="res://Component_Base/component_1.gd" id="1_tw6u5"]
 [ext_resource type="TileSet" uid="uid://bxjm1yvngqnik" path="res://Tilemaps/new_tile_set.tres" id="2_tw6u5"]
 
 [node name="Component 1" type="Node2D" unique_id=1624021896]
