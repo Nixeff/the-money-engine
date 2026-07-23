@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8r362ed6k1y7"]
 
 [ext_resource type="TileSet" uid="uid://bxjm1yvngqnik" path="res://new_tile_set.tres" id="1_v1tdb"]
-[ext_resource type="Script" uid="uid://co8ybbs3j23wx" path="res://tile_map.gd" id="2_v1tdb"]
+[ext_resource type="Script" uid="uid://co8ybbs3j23wx" path="res://Backpack_tile_map.gd" id="2_v1tdb"]
 
 [node name="Backpack" type="Node2D" unique_id=526599056]
 
