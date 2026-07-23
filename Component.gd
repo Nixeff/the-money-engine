@@ -41,4 +41,5 @@ func place(toX, toY):
 		currentMainCell = Vector2i(toX,toY)
 		for cell in shape:
 			BPTileMap.changeStatus(cell.x+toX,cell.y+toY,true)
+		placed = true
 	
