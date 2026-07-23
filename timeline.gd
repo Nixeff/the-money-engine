@@ -1,6 +1,6 @@
 extends Node2D
 
-var time = 30
+var time = 10
 const event = preload("res://Event.tscn")
 
 func _ready() -> void:
@@ -8,6 +8,9 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	get_node("Label").changeText(time)
+	if time <= 0:
+		spawn_event()
+		time = 10
 
 func _on_timer_timeout() -> void:
 	time -= 1
