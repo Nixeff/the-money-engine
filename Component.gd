@@ -72,9 +72,14 @@ func pickUp():
 func place(toX, toY):
 	var canPlace = true
 	for cell in shape:
+		print(toX)
+		if(CurentTileMap == InvTileMap):
+			toX -= InvTileMap.position.x
+			toY -= InvTileMap.position.y
+		print(toX)
 		var targetCell = CurentTileMap.getCell(cell.x+toX,cell.y+toY)
+		print(cell.x+toX,cell.y+toY)
 		if(targetCell == null):
-			print("bla")
 			canPlace = false
 			break
 		if(targetCell.isFull):
@@ -93,6 +98,7 @@ func place(toX, toY):
 		position.y = targetCell.posY
 		placed = true
 	else:
+		print("hi")
 		place(currentMainCell.x,currentMainCell.y)
 		for cell in shape:
 			CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,true)
