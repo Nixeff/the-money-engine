@@ -19,7 +19,7 @@ unique_name_in_owner = true
 position = Vector2(565, 0)
 
 [node name="Timeline" parent="." unique_id=484185324 instance=ExtResource("3_3dxm6")]
-position = Vector2(390, -52)
+position = Vector2(0, -71)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2101014430]
 position = Vector2(433, 197)
