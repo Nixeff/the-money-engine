@@ -1,21 +1,13 @@
 [gd_scene format=3 uid="uid://ca0bvdk6khdwa"]
 
-[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="1_emypk"]
 [ext_resource type="Script" uid="uid://bm42p0t0ikeq2" path="res://component_1.gd" id="1_tw6u5"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_emypk"]
-texture = ExtResource("1_emypk")
-texture_region_size = Vector2i(128, 128)
-0:0/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_g4v7s"]
-tile_size = Vector2i(128, 128)
-sources/0 = SubResource("TileSetAtlasSource_emypk")
+[ext_resource type="TileSet" uid="uid://bxjm1yvngqnik" path="res://new_tile_set.tres" id="2_tw6u5"]
 
 [node name="Component 1" type="Node2D" unique_id=1624021896]
 script = ExtResource("1_tw6u5")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=2102613083]
-tile_set = SubResource("TileSet_g4v7s")
+scale = Vector2(8, 8)
+tile_set = ExtResource("2_tw6u5")
 format = 2
-layer_0/tile_data = PackedInt32Array(0, 0, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0)
+layer_0/tile_data = PackedInt32Array(0, 0, 2, 1, 65536, 2, 65537, 65536, 3, 131073, 65536, 4)

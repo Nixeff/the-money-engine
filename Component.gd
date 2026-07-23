@@ -23,7 +23,8 @@ func _input(event) -> void:
 		var mousePos = BPTileMap.getMousePos()
 		print(mousePos)
 		if(pickedUp):
-			place(mousePos.x,mousePos.y)
+			print(mousePos)
+			place(mousePos.x/8,mousePos.y/8)
 		pickUp()
 
 func _process(delta: float) -> void:
