@@ -28,6 +28,7 @@ position = Vector2(368, 378)
 position = Vector2(433, 197)
 
 [node name="Components" type="Node" parent="." unique_id=911332315]
+unique_name_in_owner = true
 script = ExtResource("4_lgr22")
 
 [node name="Player" type="Node" parent="." unique_id=324535642]
