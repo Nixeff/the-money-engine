@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b8r362ed6k1y7"]
 
 [ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="1_8cmfj"]
-[ext_resource type="Script" uid="uid://co8ybbs3j23wx" path="res://tile_map.gd" id="2_v1tdb"]
+[ext_resource type="Script" uid="uid://co8ybbs3j23wx" path="res://Backpack_tile_map.gd" id="2_v1tdb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8cmfj"]
 texture = ExtResource("1_8cmfj")
