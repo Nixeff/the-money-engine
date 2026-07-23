@@ -4,7 +4,7 @@
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="1_q5bov"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lgr22"]
-size = Vector2(126, 126)
+size = Vector2(62, 62)
 
 [node name="SmallMoneyGen" type="StaticBody2D" unique_id=702273823]
 input_pickable = true
@@ -19,5 +19,5 @@ format = 2
 layer_0/tile_data = PackedInt32Array(0, 0, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1646882284]
-position = Vector2(64, 64)
+position = Vector2(32, 32)
 shape = SubResource("RectangleShape2D_lgr22")

@@ -4,7 +4,7 @@
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="1_48eo7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(128, 247)
+size = Vector2(63, 122)
 
 [node name="MedMoneyGen" type="StaticBody2D" unique_id=445648705]
 input_pickable = true
@@ -12,7 +12,7 @@ script = ExtResource("1_38nt7")
 metadata/Cooldown = 50.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
-position = Vector2(64, 124.5)
+position = Vector2(31.5, 62)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1732315003]

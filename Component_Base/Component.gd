@@ -48,9 +48,12 @@ func _process(delta: float) -> void:
 
 func _mouse_enter() -> void:
 	Hovered = true
+	print(Hovered)
 
 func _mouse_exit() -> void:
+	
 	Hovered = false
+	print(Hovered)
 
 func addTimer(time):
 	if(Active):
