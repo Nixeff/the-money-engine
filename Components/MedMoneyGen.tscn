@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://desng27jvioby"]
+
+[ext_resource type="Script" uid="uid://c6k1iq6qffb82" path="res://Components/med_money_gen.gd" id="1_38nt7"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="1_48eo7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(128, 247)
+
+[node name="MedMoneyGen" type="StaticBody2D" unique_id=445648705]
+input_pickable = true
+script = ExtResource("1_38nt7")
+metadata/Cooldown = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
+position = Vector2(64, 124.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1732315003]
+scale = Vector2(2, 2)
+tile_set = ExtResource("1_48eo7")
+format = 2
+layer_0/tile_data = PackedInt32Array(0, 0, 3, 65536, 0, 4)

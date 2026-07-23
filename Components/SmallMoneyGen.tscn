@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d0ji4hjpy8ggm"]
+
+[ext_resource type="Script" uid="uid://0152expgch18" path="res://Components/small_money_gen.gd" id="1_2s4y0"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="1_q5bov"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lgr22"]
+size = Vector2(126, 126)
+
+[node name="SmallMoneyGen" type="StaticBody2D" unique_id=702273823]
+input_pickable = true
+script = ExtResource("1_2s4y0")
+metadata/Cooldown = 20.0
+
+[node name="TileMap" type="TileMap" parent="." unique_id=34713093]
+scale = Vector2(2, 2)
+tile_set = ExtResource("1_q5bov")
+rendering_quadrant_size = 32
+format = 2
+layer_0/tile_data = PackedInt32Array(0, 0, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1646882284]
+position = Vector2(64, 64)
+shape = SubResource("RectangleShape2D_lgr22")
