@@ -1,13 +1,15 @@
 extends Node2D
 
 var time
-var player
-var takeMoney
+var interact
 var speed
 
 func _process(delta: float) -> void:
 	var direction = Vector2.LEFT
 	position += direction * speed * delta
 	if time <= 0:
-		player.takeMoney(takeMoney)
+		effect()
 		queue_free()
+
+func effect():
+	print("something")
