@@ -15,4 +15,4 @@ position = Vector2(433, 197)
 [node name="Components" type="Node" parent="." unique_id=911332315]
 
 [node name="Component 1" parent="Components" unique_id=1624021896 instance=ExtResource("2_r0du0")]
-position = Vector2(784, 101)
+position = Vector2(715, -36)

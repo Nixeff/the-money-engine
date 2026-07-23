@@ -1,9 +1,10 @@
-extends Node
+extends Node2D
 
 var BP
 var BPTileMap
 var shape = [Vector2i(0,0),Vector2i(1,0),Vector2i(1,1),Vector2i(1,2)]
 var placed = false
+var pickedUp = false
 var currentMainCell
 
 func _ready() -> void:
@@ -13,10 +14,25 @@ func _ready() -> void:
 	place(0,0)
 
 func _input(event) -> void:
-	
 	if event.is_action_pressed("LeftClick"): #press mouse button 1 (left mouse button)
 		var mousePos = BPTileMap.getMousePos()
-		place(mousePos.x,mousePos.y)
+		if(pickedUp):
+			place(mousePos.x,mousePos.y)
+		pickUp()
+
+func _process(delta: float) -> void:
+	if pickedUp:
+		position.x = get_global_mouse_position().x
+		position.y = get_global_mouse_position().y
+
+func pickUp():
+	if pickedUp:
+		pickedUp = false
+	else:
+		pickedUp = true
+		if placed:
+			for cell in shape:
+				BPTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
 
 func place(toX, toY):
 	
@@ -35,11 +51,15 @@ func place(toX, toY):
 			print("Good")
 	
 	if canPlace:
-		if placed:
-			for cell in shape:
-				BPTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
 		currentMainCell = Vector2i(toX,toY)
 		for cell in shape:
 			BPTileMap.changeStatus(cell.x+toX,cell.y+toY,true)
+		var targetCell = BPTileMap.getCell(toX,toY)
+		position.x = targetCell.posX
+		position.y = targetCell.posY
 		placed = true
+	else:
+		place(currentMainCell.x,currentMainCell.y)
+		for cell in shape:
+			BPTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,true)
 	

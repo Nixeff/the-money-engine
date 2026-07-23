@@ -18,4 +18,4 @@ script = ExtResource("1_tw6u5")
 [node name="TileMap" type="TileMap" parent="." unique_id=2102613083]
 tile_set = SubResource("TileSet_g4v7s")
 format = 2
-layer_0/tile_data = PackedInt32Array(-1, 0, 0, -65536, 0, 0)
+layer_0/tile_data = PackedInt32Array(0, 0, 0, 1, 0, 0, 65537, 0, 0, 131073, 0, 0)
