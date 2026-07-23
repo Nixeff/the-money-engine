@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dxf34im306qni"]
+
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="1_v1tdb"]
+[ext_resource type="Script" path="res://Backpack_tile_map.gd" id="2_v1tdb"]
+
+[node name="Backpack" type="Node2D" unique_id=526599056]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1224921229]
+scale = Vector2(2, 2)
+tile_set = ExtResource("1_v1tdb")
+format = 2
+script = ExtResource("2_v1tdb")

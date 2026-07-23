@@ -1,4 +1,4 @@
-extends "res://Component.gd"
+extends "res://Component_Base/Component.gd"
 var player
 
 func _ready() -> void:
