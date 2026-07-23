@@ -2,8 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://b8r362ed6k1y7" path="res://Backpack.tscn" id="1_uu6xs"]
 [ext_resource type="PackedScene" uid="uid://dtmdg2qopd824" path="res://Inventory.tscn" id="2_cm0pq"]
-[ext_resource type="PackedScene" uid="uid://ca0bvdk6khdwa" path="res://Component 1.tscn" id="2_r0du0"]
-[ext_resource type="PackedScene" uid="uid://do0bijdso1hvt" path="res://Timeline.tscn" id="3_3dxm6"]
+[ext_resource type="Script" uid="uid://vanr3abcj145" path="res://components.gd" id="3_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://cmxtwuchg1qjl" path="res://Components/SquareGen.tscn" id="3_fos0i"]
 [ext_resource type="Script" uid="uid://caxvhi337xryx" path="res://player.gd" id="4_cm0pq"]
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://money.gd" id="5_fos0i"]
 
@@ -16,9 +16,6 @@ position = Vector2(-1, 2)
 [node name="Inventory" parent="." unique_id=1821533624 instance=ExtResource("2_cm0pq")]
 unique_name_in_owner = true
 position = Vector2(565, 0)
-
-[node name="Timeline" parent="." unique_id=484185324 instance=ExtResource("3_3dxm6")]
-position = Vector2(439, -92)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2101014430]
 position = Vector2(433, 197)
