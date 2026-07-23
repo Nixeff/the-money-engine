@@ -15,9 +15,9 @@ var placed = false
 var pickedUp = false
 var currentMainCell
 
-func _ready() -> void:
-	BP = get_node("%Backpack")
-	Inv = get_node("%Inventory")
+func _enter_tree() -> void:
+	BP = get_parent().get_parent().get_node("%Backpack")
+	Inv = get_parent().get_parent().get_node("%Inventory")
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
 	CurentTileMap = InvTileMap
