@@ -1,6 +1,6 @@
 [gd_resource type="TileSet" format=3 uid="uid://bxjm1yvngqnik"]
 
-[ext_resource type="Texture2D" uid="uid://6wxfohrnf2ic" path="res://untitled.png" id="1_e3020"]
+[ext_resource type="Texture2D" uid="uid://6wxfohrnf2ic" path="res://art/untitled.png" id="1_e3020"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ujgj0"]
 texture = ExtResource("1_e3020")

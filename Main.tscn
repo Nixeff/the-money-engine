@@ -3,10 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://b8r362ed6k1y7" path="res://Backpack.tscn" id="1_uu6xs"]
 [ext_resource type="PackedScene" uid="uid://dtmdg2qopd824" path="res://Inventory.tscn" id="2_cm0pq"]
 [ext_resource type="PackedScene" uid="uid://do0bijdso1hvt" path="res://Timeline.tscn" id="3_3dxm6"]
-[ext_resource type="PackedScene" uid="uid://cmxtwuchg1qjl" path="res://Components/SquareGen.tscn" id="3_fos0i"]
 [ext_resource type="Script" uid="uid://caxvhi337xryx" path="res://player.gd" id="4_cm0pq"]
 [ext_resource type="Script" uid="uid://vanr3abcj145" path="res://components.gd" id="4_lgr22"]
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://money.gd" id="5_fos0i"]
+[ext_resource type="PackedScene" uid="uid://desng27jvioby" path="res://Components/MedMoneyGen.tscn" id="5_lgr22"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
 
@@ -27,8 +27,7 @@ position = Vector2(433, 197)
 [node name="Components" type="Node" parent="." unique_id=911332315]
 script = ExtResource("4_lgr22")
 
-[node name="SquareGen" parent="Components" unique_id=643544510 instance=ExtResource("3_fos0i")]
-metadata/Cooldown = 20.0
+[node name="MedMoneyGen" parent="Components" unique_id=445648705 instance=ExtResource("5_lgr22")]
 
 [node name="Player" type="Node" parent="." unique_id=324535642]
 unique_name_in_owner = true
@@ -38,9 +37,10 @@ metadata/Money = 0.0
 [node name="UI" type="Control" parent="." unique_id=1858119954]
 layout_mode = 3
 anchors_preset = 0
-offset_left = 1.0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 41.0
+offset_bottom = 41.0
 
 [node name="Money" type="Label" parent="UI" unique_id=1203873620]
 unique_name_in_owner = true

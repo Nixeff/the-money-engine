@@ -19,7 +19,7 @@ func _ready() -> void:
 	Inv = get_node("%Inventory")
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
-	CurentTileMap = BPTileMap
+	CurentTileMap = InvTileMap
 	Cooldown = get_meta("Cooldown")
 	RemainingCooldown = Cooldown
 	
@@ -34,7 +34,7 @@ func _input(event) -> void:
 		var mousePos = CurentTileMap.getMousePos()
 		if(pickedUp):
 			print(mousePos)
-			place(mousePos.x/8,mousePos.y/8)
+			place(mousePos.x/2,mousePos.y/2)
 			pickUp()
 		elif Hovered:
 			print(Hovered)
@@ -70,9 +70,7 @@ func pickUp():
 				CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
 
 func place(toX, toY):
-	
 	var canPlace = true
-	print(currentMainCell)
 	for cell in shape:
 		var targetCell = CurentTileMap.getCell(cell.x+toX,cell.y+toY)
 		if(targetCell == null):
@@ -102,8 +100,8 @@ func place(toX, toY):
 func setTileMap():
 	var BPPos = BPTileMap.getMousePos()
 	var InvPos  = InvTileMap.getMousePos()
-	var BackpackCell = BPTileMap.getCell(BPPos.x/8,BPPos.y/8)
-	var InvenoryCell = InvTileMap.getCell(InvPos.x/8,InvPos.y/8)
+	var BackpackCell = BPTileMap.getCell(BPPos.x/2,BPPos.y/2)
+	var InvenoryCell = InvTileMap.getCell(InvPos.x/2,InvPos.y/2)
 	if(BackpackCell != null):
 		print("BP")
 		CurentTileMap = BPTileMap

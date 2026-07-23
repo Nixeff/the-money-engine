@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cmxtwuchg1qjl"]
 
 [ext_resource type="Script" uid="uid://bh3e1fyk58g1" path="res://Components/square_gen.gd" id="1_et40p"]
-[ext_resource type="TileSet" uid="uid://bxjm1yvngqnik" path="res://new_tile_set.tres" id="1_f2xiv"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_et40p"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(255, 255)
@@ -9,13 +9,13 @@ size = Vector2(255, 255)
 [node name="SquareGen" type="StaticBody2D" unique_id=1316156179]
 input_pickable = true
 script = ExtResource("1_et40p")
-metadata/Cooldown = 1.0
+metadata/Cooldown = 100.0
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1705746685]
-scale = Vector2(8, 8)
-tile_set = ExtResource("1_f2xiv")
+scale = Vector2(2, 2)
+tile_set = ExtResource("2_et40p")
 format = 2
-layer_0/tile_data = PackedInt32Array(0, 65536, 5, 1, 131072, 5, 65537, 131072, 6, 65536, 65536, 6)
+layer_0/tile_data = PackedInt32Array(0, 65536, 2, 1, 131072, 2, 65537, 131072, 3, 65536, 65536, 3)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1077209304]
 position = Vector2(128.5, 128.5)

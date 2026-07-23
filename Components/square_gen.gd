@@ -11,4 +11,4 @@ func _process(delta: float) -> void:
 	Hitbox = get_node("CollisionShape2D")
 
 func effect():
-	player.addMoney(1)
+	player.addMoney(10)
