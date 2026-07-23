@@ -1,11 +1,15 @@
-extends Node2D
+extends StaticBody2D
 
+var Hovered = false
+var Cooldown
+var RemainingCooldown
 var BP
 var Inv
 var BPTileMap
 var InvTileMap
 var CurentTileMap
-var shape = [Vector2i(0,0),Vector2i(1,0),Vector2i(1,1),Vector2i(1,2)]
+var Hitbox
+var shape = [Vector2i(0,0)]
 var placed = false
 var pickedUp = false
 var currentMainCell
@@ -16,6 +20,11 @@ func _ready() -> void:
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
 	CurentTileMap = BPTileMap
+	Cooldown = get_meta("Cooldown")
+	RemainingCooldown = Cooldown
+	
+	if(Hitbox == null):
+		print("Hitbox is undefined")
 	
 	place(0,0)
 
@@ -26,12 +35,30 @@ func _input(event) -> void:
 		if(pickedUp):
 			print(mousePos)
 			place(mousePos.x/8,mousePos.y/8)
-		pickUp()
+			pickUp()
+		elif Hovered:
+			print(Hovered)
+			pickUp()
 
 func _process(delta: float) -> void:
 	if pickedUp:
 		position.x = get_global_mouse_position().x
 		position.y = get_global_mouse_position().y
+
+func _mouse_enter() -> void:
+	Hovered = true
+
+func _mouse_exit() -> void:
+	Hovered = false
+
+func addTimer(time):
+	RemainingCooldown -= time
+	if RemainingCooldown < 0:
+		effect()
+		RemainingCooldown = Cooldown
+
+func effect():
+	print("placeholder")
 
 func pickUp():
 	if pickedUp:

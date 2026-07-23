@@ -24,11 +24,13 @@ position = Vector2(439, -92)
 position = Vector2(433, 197)
 
 [node name="Components" type="Node" parent="." unique_id=911332315]
+script = ExtResource("3_3dxm6")
 
-[node name="Component 1" parent="Components" unique_id=1624021896 instance=ExtResource("2_r0du0")]
-position = Vector2(434, 0)
+[node name="SquareGen" parent="Components" unique_id=643544510 instance=ExtResource("3_fos0i")]
+metadata/Cooldown = 20.0
 
 [node name="Player" type="Node" parent="." unique_id=324535642]
+unique_name_in_owner = true
 script = ExtResource("4_cm0pq")
 metadata/Money = 0.0
 
@@ -47,3 +49,10 @@ offset_top = -119.0
 offset_right = 40.0
 offset_bottom = -42.0
 script = ExtResource("5_fos0i")
+
+[node name="ComponentTimer" type="Timer" parent="." unique_id=451657961]
+unique_name_in_owner = true
+wait_time = 0.05
+
+[connection signal="ready" from="ComponentTimer" to="Components" method="_on_component_timer_ready"]
+[connection signal="timeout" from="ComponentTimer" to="Components" method="_on_component_timer_timeout"]
