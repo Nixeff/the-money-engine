@@ -1,6 +1,7 @@
 extends StaticBody2D
 
 var Hovered = false
+var Active = false
 var Cooldown
 var RemainingCooldown
 var BP
@@ -14,9 +15,9 @@ var placed = false
 var pickedUp = false
 var currentMainCell
 
-func _ready() -> void:
-	BP = get_node("%Backpack")
-	Inv = get_node("%Inventory")
+func _enter_tree() -> void:
+	BP = get_parent().get_parent().get_node("%Backpack")
+	Inv = get_parent().get_parent().get_node("%Inventory")
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
 	CurentTileMap = InvTileMap
@@ -52,10 +53,11 @@ func _mouse_exit() -> void:
 	Hovered = false
 
 func addTimer(time):
-	RemainingCooldown -= time
-	if RemainingCooldown < 0:
-		effect()
-		RemainingCooldown = Cooldown
+	if(Active):
+		RemainingCooldown -= time
+		if RemainingCooldown < 0:
+			effect()
+			RemainingCooldown = Cooldown
 
 func effect():
 	print("placeholder")
@@ -98,7 +100,6 @@ func place(toX, toY):
 		position.y = targetCell.posY
 		placed = true
 	else:
-		print("hi")
 		place(currentMainCell.x,currentMainCell.y)
 		for cell in shape:
 			CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,true)
@@ -110,7 +111,9 @@ func setTileMap():
 	var InvenoryCell = InvTileMap.getCell(InvPos.x/2,InvPos.y/2)
 	if(BackpackCell != null):
 		print("BP")
+		Active = true
 		CurentTileMap = BPTileMap
 	else:
 		print("Inv")
+		Active = false
 		CurentTileMap = InvTileMap

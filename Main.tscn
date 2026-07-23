@@ -7,7 +7,6 @@
 [ext_resource type="Script" uid="uid://vanr3abcj145" path="res://Component_Base/components.gd" id="4_lgr22"]
 [ext_resource type="PackedScene" uid="uid://1575wy3c00yl" path="res://Player_Field/Shop.tscn" id="4_trn2v"]
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://Player_Field/money.gd" id="5_fos0i"]
-[ext_resource type="PackedScene" uid="uid://desng27jvioby" path="res://Components/MedMoneyGen.tscn" id="5_lgr22"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
 
@@ -30,8 +29,6 @@ position = Vector2(433, 197)
 
 [node name="Components" type="Node" parent="." unique_id=911332315]
 script = ExtResource("4_lgr22")
-
-[node name="MedMoneyGen" parent="Components" unique_id=445648705 instance=ExtResource("5_lgr22")]
 
 [node name="Player" type="Node" parent="." unique_id=324535642]
 unique_name_in_owner = true
