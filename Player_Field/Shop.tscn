@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://1575wy3c00yl"]
+
+[ext_resource type="Script" uid="uid://daxfsshwhbcsf" path="res://Player_Field/shop.gd" id="1_iqmp8"]
+
+[node name="Shop" type="Node2D" unique_id=479038850]
+script = ExtResource("1_iqmp8")
+
+[node name="Button" type="Button" parent="." unique_id=968191997]
+anchors_preset = -1
+offset_right = 37.0
+offset_bottom = 31.0
+text = "buy small block"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=401047354]
+anchors_preset = -1
+offset_top = 38.0
+offset_right = 151.0
+offset_bottom = 69.0
+text = "buy medium block"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button3" type="Button" parent="." unique_id=592070859]
+anchors_preset = -1
+offset_top = 75.0
+offset_right = 110.0
+offset_bottom = 106.0
+text = "buy big block"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
