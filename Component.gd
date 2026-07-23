@@ -17,7 +17,8 @@ func _input(event) -> void:
 	if event.is_action_pressed("LeftClick"): #press mouse button 1 (left mouse button)
 		var mousePos = BPTileMap.getMousePos()
 		if(pickedUp):
-			place(mousePos.x,mousePos.y)
+			print(mousePos)
+			place(mousePos.x/8,mousePos.y/8)
 		pickUp()
 
 func _process(delta: float) -> void:
