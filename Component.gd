@@ -12,17 +12,18 @@ func _ready() -> void:
 	
 	place(0,0)
 
-func _process(delta: float) -> void:
+func _input(event) -> void:
 	
-	if Input.is_mouse_button_pressed(1): #press mouse button 1 (left mouse button)
-		place(0,0)
+	if event.is_action_pressed("LeftClick"): #press mouse button 1 (left mouse button)
+		var mousePos = BPTileMap.getMousePos()
+		place(mousePos.x,mousePos.y)
 
 func place(toX, toY):
-	var mousePos = BPTileMap.getMousePos()
+	
 	var canPlace = true
 	
 	for cell in shape:
-		var targetCell = BPTileMap.getCell(cell.x+mousePos.x,cell.y+mousePos.y)
+		var targetCell = BPTileMap.getCell(cell.x+toX,cell.y+toY)
 		if(targetCell == null):
 			canPlace = false
 			break
@@ -37,7 +38,7 @@ func place(toX, toY):
 		if placed:
 			for cell in shape:
 				BPTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
-		currentMainCell = Vector2i(mousePos.x,mousePos.y)
+		currentMainCell = Vector2i(toX,toY)
 		for cell in shape:
-			BPTileMap.changeStatus(cell.x+mousePos.x,cell.y+mousePos.y,true)
+			BPTileMap.changeStatus(cell.x+toX,cell.y+toY,true)
 	
