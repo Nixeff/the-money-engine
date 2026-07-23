@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://mqo8u2yaaqk5"]
+
+[ext_resource type="Script" uid="uid://dodreameckjwo" path="res://Events/spawn_small_comp_event.gd" id="1_o1swr"]
+[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_yqxq5"]
+
+[node name="Spawn_Small_Comp_Event" type="Area2D" unique_id=29709141]
+script = ExtResource("1_o1swr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=248335601]
+texture = ExtResource("2_yqxq5")
+
+[node name="Timer" type="Timer" parent="." unique_id=2132949222]
+
+[connection signal="ready" from="Timer" to="." method="_on_timer_ready"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
