@@ -4,7 +4,7 @@ extends Node
 
 var components = get_children() 
 var timer
-var preComponents = {"Small": preload("res://Components/SmallMoneyGen.tscn"), "Medium": preload("res://Components/MedMoneyGen.tscn"), "Large": preload("res://Components/SquareGen.tscn")}
+var preComponents = {"Small": preload("res://Components/SmallMoneyGen.tscn"), "Medium": preload("res://Components/MedMoneyGen.tscn"), "Large": preload("res://Components/SquareGen.tscn"),"SmallBuff": preload("res://Components/SmallBuffComp.tscn")}
 
 func addTime(amount):
 	components = get_children() 
@@ -15,7 +15,7 @@ func _on_component_timer_timeout() -> void:
 	addTime(0.05)
 	
 func _ready() -> void:
-	createComponent("Large")
+	createComponent("SmallBuff")
 
 
 func _on_component_timer_ready() -> void:

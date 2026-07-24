@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://uxutsdbvbiqy"]
+
+[ext_resource type="Script" uid="uid://cw4bjhwxsnwoe" path="res://Components/small_buff_comp.gd" id="1_3mjby"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_qe0lp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(63, 63)
+
+[node name="SmallBuffComp" type="StaticBody2D" unique_id=445648705]
+input_pickable = true
+script = ExtResource("1_3mjby")
+metadata/Cooldown = 0.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
+position = Vector2(31.5, 32.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1732315003]
+scale = Vector2(2, 2)
+tile_set = ExtResource("2_qe0lp")
+format = 2
+layer_0/tile_data = PackedInt32Array(0, 0, 3)
