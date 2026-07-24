@@ -4,7 +4,7 @@ var time
 var interact
 var speed
 var grace = false
-var distance = 750
+var distance = 1150
 
 func _process(delta: float) -> void:
 	var direction = Vector2.LEFT

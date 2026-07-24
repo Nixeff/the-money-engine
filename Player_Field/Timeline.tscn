@@ -16,6 +16,6 @@ autostart = true
 
 [node name="Spawnpoint" type="Marker2D" parent="." unique_id=1238649242]
 unique_name_in_owner = true
-position = Vector2(438, 0)
+position = Vector2(640, 0)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -5,8 +5,10 @@ var spawntime = 10
 var curentEvent
 var grace = true
 const events = {1: preload("res://Events/take_money_event.tscn"), 2: preload("res://Events/spawn_small_comp_event.tscn")}
+var shop
 
 func _ready() -> void:
+	shop = get_node("%Shop")
 	spawn_event(2)
 	
 
@@ -36,6 +38,7 @@ func acivateGrace():
 	else:
 		grace = true
 		gracetime = 10
+	shop.toggelShowShop()
 	curentEvent = %Spawnpoint.get_children()
 	for event in curentEvent:
 		event.changeGrace()
