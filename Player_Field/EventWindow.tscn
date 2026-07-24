@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://01yb3jv6ubq0"]
+
+[ext_resource type="Script" uid="uid://bn3vqiqvpcr24" path="res://Player_Field/event_window.gd" id="1_uunmi"]
+
+[node name="EventWindow" type="Node2D" unique_id=1895926673]
+script = ExtResource("1_uunmi")

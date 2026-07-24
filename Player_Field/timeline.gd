@@ -9,7 +9,7 @@ var shop
 
 func _ready() -> void:
 	shop = get_node("%Shop")
-	spawn_event(2)
+	spawn_event(randi_range(1,3))
 	
 
 func _process(delta: float) -> void:
@@ -17,7 +17,7 @@ func _process(delta: float) -> void:
 	if gracetime <= 0:
 		acivateGrace()
 	if spawntime <= 0:
-		#spawn_event(randi_range(1,3))
+		spawn_event(randi_range(1,3))
 		spawntime = 10
 
 func _on_timer_timeout() -> void:

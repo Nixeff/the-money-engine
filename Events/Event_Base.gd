@@ -5,6 +5,7 @@ var interact
 var speed
 var grace = false
 var distance = 1150
+@onready var eventWindow = get_parent().get_parent().get_node("%EventWindow")
 
 func _process(delta: float) -> void:
 	var direction = Vector2.LEFT
@@ -16,8 +17,8 @@ func _process(delta: float) -> void:
 func effect():
 	print("something")
 	
-func changeTime(new_time):
-	time += new_time
+func changeTime(newTime):
+	time += newTime
 	speed = distance/time
 
 func changeGrace():

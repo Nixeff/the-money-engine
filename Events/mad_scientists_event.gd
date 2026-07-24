@@ -1,16 +1,15 @@
 extends "res://Events/event_base.gd"
 
-var componentTypes
+var madEvent
 
 func _ready() -> void:
 	time = 10
 	speed = distance/time
-	interact = get_parent().get_parent().get_node("%Components")
-	componentTypes = ["Small", "Medium", "Large"]
+	madEvent = eventWindow.get_child(0)
 
 func effect():
 	super()
-	interact.createComponent(componentTypes[randi_range(0,2)])
+	eventWindow.spawn_event("Mad")
 
 func _on_timer_timeout() -> void:
 	time -= 1
