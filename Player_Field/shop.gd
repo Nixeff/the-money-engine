@@ -10,14 +10,16 @@ func _ready() -> void:
 	ShopSlots = {"1": get_node("Slot1"),"2":get_node("Slot2"),"3":get_node("Slot3")}
 	setUpShops({"Name":"Small","Cost":5,"Shape":[Vector2(0,1)]},{"Name":"Medium","Cost":10,"Shape":[Vector2(0,1),Vector2(0,2)]},{"Name":"Large","Cost":20,"Shape":[Vector2(0,1),Vector2(0,2),Vector2(1,2),Vector2(1,1)]})
 
-func setUpShops(item1,item2,item3):
+func setUpShops(item1,item2,item3): ## example of Item = {"Name":"Small","Cost":5,"Shape":[Vector2(0,1)]}
 	ShopSlots["1"].setUpShop(item1["Name"],item1["Cost"],item1["Shape"])
 	ShopSlots["2"].setUpShop(item2["Name"],item2["Cost"],item2["Shape"])
 	ShopSlots["3"].setUpShop(item3["Name"],item3["Cost"],item3["Shape"])
 
-func _process(delta: float) -> void:
-	pass
-
+func toggelShowShop():
+	if(visible):
+		visible = false
+	else:
+		visible = true
 
 func _on_button_pressed() -> void:
 	Components.createComponent(ShopSlots["1"].getItem())

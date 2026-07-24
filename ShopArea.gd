@@ -6,7 +6,7 @@ var visual
 var displayLocation
 var displayCost
 
-func setUpShop(costIn, itemIn, visualIn):
+func setUpShop(itemIn,costIn,visualIn):
 	cost = costIn
 	item = itemIn
 	visual = visualIn
