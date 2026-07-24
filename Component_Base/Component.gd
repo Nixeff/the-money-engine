@@ -23,24 +23,33 @@ func _enter_tree() -> void:
 	CurentTileMap = InvTileMap
 	Cooldown = get_meta("Cooldown")
 	RemainingCooldown = Cooldown
-	
-	if(Hitbox == null):
-		print("Hitbox is undefined")
-	
-	place(0,0)
+	setUpShape()
+	var iniX = 0
+	var iniY = 0
+	while(!placed):
+		if(place(iniX,iniY, true)):
+			break
+		iniX += 1
+		if(iniX>4):
+			iniX = 0
+			iniY += 1
+		if(iniY>4):
+			queue_free()
+			break
+
+func setUpShape():
+	print("Placeholder")
 
 func _input(event) -> void:
 	if event.is_action_pressed("LeftClick"): #press mouse button 1 (left mouse button)
-		var mousePos = CurentTileMap.getMousePos()
 		if(pickedUp):
 			setTileMap()
-			print(mousePos)
+			var mousePos = CurentTileMap.getMousePos()
 			place(mousePos.x/2,mousePos.y/2)
 			pickUp()
 		elif Hovered:
 			setTileMap()
-			
-			print(Hovered)
+			var mousePos = CurentTileMap.getMousePos()
 			pickUp()
 
 func _process(delta: float) -> void:
@@ -50,12 +59,9 @@ func _process(delta: float) -> void:
 
 func _mouse_enter() -> void:
 	Hovered = true
-	print(Hovered)
 
 func _mouse_exit() -> void:
-	
 	Hovered = false
-	print(Hovered)
 
 func addTimer(time):
 	if(Active):
@@ -76,16 +82,13 @@ func pickUp():
 			for cell in shape:
 				CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
 
-func place(toX, toY):
+func place(toX, toY, initialPlace = false):
 	var canPlace = true
 	for cell in shape:
-		print(toX)
 		if(CurentTileMap == InvTileMap):
 			toX -= InvTileMap.position.x
 			toY -= InvTileMap.position.y
-		print(toX)
 		var targetCell = CurentTileMap.getCell(cell.x+toX,cell.y+toY)
-		print(cell.x+toX,cell.y+toY)
 		if(targetCell == null):
 			canPlace = false
 			break
@@ -98,16 +101,26 @@ func place(toX, toY):
 	
 	if canPlace:
 		currentMainCell = Vector2i(toX,toY)
+		print(shape)
 		for cell in shape:
 			CurentTileMap.changeStatus(cell.x+toX,cell.y+toY,true)
+			print(cell.x+toX)
+			print(cell.y+toY)
+			print("----")	
 		var targetCell = CurentTileMap.getCell(toX,toY)
 		position.x = targetCell.posX
 		position.y = targetCell.posY
 		placed = true
-	else:
+
+		return true
+	elif !initialPlace:
 		place(currentMainCell.x,currentMainCell.y)
 		for cell in shape:
 			CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,true)
+
+		return false
+	else:
+		return false
 	
 func setTileMap():
 	var BPPos = BPTileMap.getMousePos()
@@ -115,10 +128,8 @@ func setTileMap():
 	var BackpackCell = BPTileMap.getCell(BPPos.x/2,BPPos.y/2)
 	var InvenoryCell = InvTileMap.getCell(InvPos.x/2,InvPos.y/2)
 	if(BackpackCell != null):
-		print("BP")
 		Active = true
 		CurentTileMap = BPTileMap
 	else:
-		print("Inv")
 		Active = false
 		CurentTileMap = InvTileMap
