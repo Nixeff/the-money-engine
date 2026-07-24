@@ -3,6 +3,7 @@ extends Node2D
 var time
 var interact
 var speed
+var grace = false
 var distance = 750
 
 func _process(delta: float) -> void:
@@ -17,4 +18,14 @@ func effect():
 	
 func changeTime(new_time):
 	time += new_time
-	speed = distance/time
+	speed = distance/time	
+
+func changeGrace():
+	if grace:
+		grace = false
+		if time > 0:
+			changeTime(-(time/2))
+	else:
+		grace = true 
+		if time > 0:
+			changeTime(time)
