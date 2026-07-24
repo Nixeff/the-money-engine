@@ -1,6 +1,6 @@
 extends Node2D
 
-var gracetime = 20
+var gracetime = 10
 var spawntime = 10
 var curentEvent
 var grace = true
@@ -14,7 +14,6 @@ func _process(delta: float) -> void:
 	get_node("Label").changeText(gracetime)
 	if gracetime <= 0:
 		acivateGrace()
-		gracetime = 20
 	if spawntime <= 0:
 		spawn_event(randi_range(1,2))
 		spawntime = 10
@@ -33,8 +32,10 @@ func spawn_event(CID):
 func acivateGrace():
 	if grace:
 		grace = false
+		gracetime = 30
 	else:
 		grace = true
+		gracetime = 10
 	curentEvent = %Spawnpoint.get_children()
 	for event in curentEvent:
 		event.changeGrace()
