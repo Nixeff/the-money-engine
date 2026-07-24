@@ -13,11 +13,13 @@ var CurentTileMap
 var CurentTileMapName
 var Hitbox
 var shape = [Vector2i(0,0)]
+var toolTip
 var placed = false
 var pickedUp = false
 var currentMainCell
 
 func _enter_tree() -> void:
+	toolTip = get_parent().get_parent().get_node("%Tooltip")
 	BP = get_parent().get_parent().get_node("%Backpack")
 	Inv = get_parent().get_parent().get_node("%Inventory")
 	BPTileMap = BP.get_child(0)
@@ -63,9 +65,13 @@ func _process(delta: float) -> void:
 		position.y = get_global_mouse_position().y
 
 func _mouse_enter() -> void:
+	
+	toolTip.toggleVisibility()
+	toolTip.setUp(get_meta("Title", "Unamed"),get_meta("Desc", "Desc"))
 	Hovered = true
 
 func _mouse_exit() -> void:
+	toolTip.toggleVisibility()
 	Hovered = false
 
 func addTimer(time):
@@ -81,6 +87,7 @@ func getName():
 func check(origin = {}):
 	var modifier = {"MoneyGainModifier": 0}
 	if(origin.is_empty()):
+		get_parent().checkForTheBigOne()
 		var sorrundingCheck = [{"x":1,"y":0},{"x":0,"y":1},{"x":-1,"y":0},{"x":0,"y":-1}]
 		
 		for cell in shape:

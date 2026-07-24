@@ -10,6 +10,8 @@ size = Vector2(128, 128)
 input_pickable = true
 script = ExtResource("1_et40p")
 metadata/Cooldown = 100.0
+metadata/Title = "Large Generator"
+metadata/Desc = "Generates 10 coins every 5 seconds"
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1705746685]
 scale = Vector2(2, 2)

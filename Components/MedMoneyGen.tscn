@@ -10,6 +10,8 @@ size = Vector2(64, 124)
 input_pickable = true
 script = ExtResource("1_38nt7")
 metadata/Cooldown = 50.0
+metadata/Title = "Medium Money Gen"
+metadata/Desc = "Produces 5 coins per 2.5 seconds"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
 position = Vector2(32, 62)
