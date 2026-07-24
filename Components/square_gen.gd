@@ -12,6 +12,6 @@ func _process(delta: float) -> void:
 	super(delta)
 	Hitbox = get_node("CollisionShape2D")
 
-func effect():
-	super()
-	player.addMoney(10)
+func effect(modifier):
+	super(modifier)
+	player.addMoney(10+modifier.MoneyGainModifier)

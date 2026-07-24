@@ -4,6 +4,7 @@ var Hovered = false
 var Active = false
 var Cooldown
 var RemainingCooldown
+var HasCooldown = false
 var BP
 var Inv
 var BPTileMap
@@ -24,7 +25,9 @@ func _enter_tree() -> void:
 	CurentTileMap = InvTileMap
 	CurentTileMapName = "InvMap"
 	Cooldown = get_meta("Cooldown")
-	RemainingCooldown = Cooldown
+	if Cooldown >0:
+		HasCooldown = true
+		RemainingCooldown = Cooldown
 	setUpShape()
 	var iniX = 0
 	var iniY = 0
@@ -66,14 +69,41 @@ func _mouse_exit() -> void:
 	Hovered = false
 
 func addTimer(time):
-	if(Active):
+	if(Active && HasCooldown):
 		RemainingCooldown -= time
 		if RemainingCooldown < 0:
-			effect()
+			effect(check())
 			RemainingCooldown = Cooldown
 
-func effect():
-	print("placeholder")
+func getName():
+	print(name)
+
+func check(origin = {}):
+	if(origin.is_empty()):
+		var sorrundingCheck = [{"x":1,"y":0},{"x":0,"y":1},{"x":-1,"y":0},{"x":0,"y":-1}]
+		for cell in shape:
+			for surrondingCell in sorrundingCheck:
+				var targetCell = CurentTileMap.getCell(currentMainCell.x+cell.x+surrondingCell.x,currentMainCell.y+cell.y+surrondingCell.y)
+				if targetCell != null:
+					var querrySelect = PhysicsPointQueryParameters2D.new()
+					querrySelect.collide_with_areas = true
+					querrySelect.collide_with_bodies = true
+					querrySelect.position = Vector2(targetCell.posX+10,targetCell.posY+10)
+					var area = get_world_2d().direct_space_state
+					
+					var colliding = area.intersect_point(querrySelect)
+					if(!colliding.is_empty()):
+						var result = colliding[0]
+						if result["collider"].get_instance_id() == get_instance_id():
+							return {"MoneyGainModifier":0}
+						return(result["collider"].check({"Size":len(shape),"Cooldown":Cooldown}))
+	else:
+		return {"MoneyGainModifier":0}
+	return {"MoneyGainModifier":0}
+
+func effect(modifier):
+	check()
+	pass
 
 func pickUp():
 	if pickedUp:
