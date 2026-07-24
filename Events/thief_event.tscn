@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bagrldb4o7cix"]
+
+[ext_resource type="Script" uid="uid://b23b1sw2lj8sw" path="res://Events/thief_event.gd" id="1_5c68s"]
+[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_81irn"]
+
+[node name="thief_event" type="Area2D" unique_id=867684258]
+script = ExtResource("1_5c68s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1379003759]
+texture = ExtResource("2_81irn")
+
+[node name="Timer" type="Timer" parent="." unique_id=1276856989]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

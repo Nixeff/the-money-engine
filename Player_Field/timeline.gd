@@ -4,7 +4,7 @@ var gracetime = 10
 var spawntime = 10
 var curentEvent
 var grace = true
-const events = {1: preload("res://Events/take_money_event.tscn"), 2: preload("res://Events/spawn_small_comp_event.tscn")}
+const events = {1: preload("res://Events/take_money_event.tscn"), 2: preload("res://Events/mad_scientists_event.tscn"), 3: preload("res://Events/thief_event.tscn")}
 var shop
 
 func _ready() -> void:
@@ -17,7 +17,7 @@ func _process(delta: float) -> void:
 	if gracetime <= 0:
 		acivateGrace()
 	if spawntime <= 0:
-		spawn_event(randi_range(1,2))
+		#spawn_event(randi_range(1,3))
 		spawntime = 10
 
 func _on_timer_timeout() -> void:

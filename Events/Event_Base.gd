@@ -18,7 +18,7 @@ func effect():
 	
 func changeTime(new_time):
 	time += new_time
-	speed = distance/time	
+	speed = distance/time
 
 func changeGrace():
 	if grace:
