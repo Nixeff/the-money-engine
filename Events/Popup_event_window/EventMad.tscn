@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bsl4u67qnimsf"]
+
+[ext_resource type="Script" uid="uid://d3ppmvia70xap" path="res://Events/Popup_event_window/event_mad.gd" id="1_uunmi"]
+[ext_resource type="Script" uid="uid://dd82acqeba8te" path="res://Events/Popup_event_window/mad_label.gd" id="2_ov6mc"]
+
+[node name="EventMad" type="Popup" unique_id=905496916]
+oversampling_override = 1.0
+initial_position = 2
+size = Vector2i(215, 100)
+visible = true
+script = ExtResource("1_uunmi")
+
+[node name="MadLabel" type="Label" parent="." unique_id=1564411059]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 230.0
+offset_bottom = 121.0
+text = "Press button for free candy"
+script = ExtResource("2_ov6mc")
+
+[node name="Button" type="Button" parent="." unique_id=100971811]
+offset_left = 34.0
+offset_top = 37.0
+offset_right = 188.0
+offset_bottom = 96.0
+text = "Yes"
+
+[node name="Timer" type="Timer" parent="." unique_id=1780036835]
+wait_time = 5.0
+autostart = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b8r362ed6k1y7" path="res://Player_Field/Backpack.tscn" id="1_uu6xs"]
 [ext_resource type="PackedScene" uid="uid://dtmdg2qopd824" path="res://Player_Field/Inventory.tscn" id="2_cm0pq"]
 [ext_resource type="PackedScene" uid="uid://do0bijdso1hvt" path="res://Player_Field/Timeline.tscn" id="3_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://01yb3jv6ubq0" path="res://Player_Field/EventWindow.tscn" id="3_trn2v"]
 [ext_resource type="Script" uid="uid://caxvhi337xryx" path="res://Player_Field/player.gd" id="4_cm0pq"]
 [ext_resource type="Script" uid="uid://vanr3abcj145" path="res://Component_Base/components.gd" id="4_lgr22"]
 [ext_resource type="PackedScene" uid="uid://1575wy3c00yl" path="res://Player_Field/Shop.tscn" id="4_trn2v"]
@@ -12,7 +13,6 @@
 
 [node name="Backpack" parent="." unique_id=526599056 instance=ExtResource("1_uu6xs")]
 unique_name_in_owner = true
-position = Vector2(-1, 2)
 
 [node name="Inventory" parent="." unique_id=1821533624 instance=ExtResource("2_cm0pq")]
 unique_name_in_owner = true
@@ -20,6 +20,9 @@ position = Vector2(565, 0)
 
 [node name="Timeline" parent="." unique_id=484185324 instance=ExtResource("3_3dxm6")]
 position = Vector2(0, -71)
+
+[node name="EventWindow" parent="." unique_id=1895926673 instance=ExtResource("3_trn2v")]
+unique_name_in_owner = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2101014430]
 position = Vector2(558, 245)
