@@ -79,30 +79,32 @@ func getName():
 	print(name)
 
 func check(origin = {}):
+	var modifier = {"MoneyGainModifier": 0}
 	if(origin.is_empty()):
 		var sorrundingCheck = [{"x":1,"y":0},{"x":0,"y":1},{"x":-1,"y":0},{"x":0,"y":-1}]
+		
 		for cell in shape:
 			for surrondingCell in sorrundingCheck:
 				var targetCell = CurentTileMap.getCell(currentMainCell.x+cell.x+surrondingCell.x,currentMainCell.y+cell.y+surrondingCell.y)
+				
 				if targetCell != null:
 					var querrySelect = PhysicsPointQueryParameters2D.new()
 					querrySelect.collide_with_areas = true
 					querrySelect.collide_with_bodies = true
-					querrySelect.position = Vector2(targetCell.posX+10,targetCell.posY+10)
+					querrySelect.position = Vector2(targetCell.posX+20,targetCell.posY+20)
 					var area = get_world_2d().direct_space_state
 					
 					var colliding = area.intersect_point(querrySelect)
 					if(!colliding.is_empty()):
 						var result = colliding[0]
-						if result["collider"].get_instance_id() == get_instance_id():
-							return {"MoneyGainModifier":0}
-						return(result["collider"].check({"Size":len(shape),"Cooldown":Cooldown}))
+						if result["collider"].get_instance_id() != get_instance_id():
+							var temp = result["collider"].check({"Size":len(shape),"Cooldown":Cooldown})
+							modifier.MoneyGainModifier += temp.get("MoneyGainModifier",0)
 	else:
-		return {"MoneyGainModifier":0}
-	return {"MoneyGainModifier":0}
+		return modifier
+	return modifier
 
 func effect(modifier):
-	check()
 	pass
 
 func pickUp():
