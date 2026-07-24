@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cy25mnguyqjqe"]
 
-[ext_resource type="Script" path="res://Inventory_tile_map.gd" id="1_3n7vm"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="1_ki15f"]
 
 [node name="Inventory" type="Node2D" unique_id=1821533624]
@@ -9,4 +8,3 @@
 scale = Vector2(2, 2)
 tile_set = ExtResource("1_ki15f")
 format = 2
-script = ExtResource("1_3n7vm")

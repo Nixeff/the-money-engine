@@ -31,13 +31,15 @@ func _enter_tree() -> void:
 
 func _input(event) -> void:
 	if event.is_action_pressed("LeftClick"): #press mouse button 1 (left mouse button)
-		setTileMap()
 		var mousePos = CurentTileMap.getMousePos()
 		if(pickedUp):
+			setTileMap()
 			print(mousePos)
 			place(mousePos.x/2,mousePos.y/2)
 			pickUp()
 		elif Hovered:
+			setTileMap()
+			
 			print(Hovered)
 			pickUp()
 
