@@ -1,6 +1,6 @@
 extends TileMap
 
-var GridSize = 3
+var GridSize = 5
 var Dic = {}
 
 func getCell(X,Y):

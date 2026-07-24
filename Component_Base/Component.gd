@@ -30,10 +30,10 @@ func _enter_tree() -> void:
 		if(place(iniX,iniY, true)):
 			break
 		iniX += 1
-		if(iniX>4):
+		if(iniX>6):
 			iniX = 0
 			iniY += 1
-		if(iniY>4):
+		if(iniY>6):
 			queue_free()
 			break
 
