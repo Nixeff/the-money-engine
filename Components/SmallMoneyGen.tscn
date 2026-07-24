@@ -10,6 +10,8 @@ size = Vector2(64, 64)
 input_pickable = true
 script = ExtResource("1_2s4y0")
 metadata/Cooldown = 20.0
+metadata/Title = "Small Money Gen"
+metadata/Desc = "Produces 1 coin every 1 Second"
 
 [node name="TileMap" type="TileMap" parent="." unique_id=34713093]
 scale = Vector2(2, 2)
