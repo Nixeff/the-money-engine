@@ -3,6 +3,7 @@ extends Node2D
 var time
 var interact
 var speed
+var distance = 750
 
 func _process(delta: float) -> void:
 	var direction = Vector2.LEFT
@@ -13,3 +14,7 @@ func _process(delta: float) -> void:
 
 func effect():
 	print("something")
+	
+func changeTime(new_time):
+	time += new_time
+	speed = distance/time

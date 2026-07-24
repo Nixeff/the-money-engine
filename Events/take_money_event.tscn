@@ -10,6 +10,6 @@ script = ExtResource("1_nblpo")
 texture = ExtResource("2_undda")
 
 [node name="Timer" type="Timer" parent="." unique_id=1854402700]
+autostart = true
 
-[connection signal="ready" from="Timer" to="." method="_on_event_timer_ready"]
-[connection signal="timeout" from="Timer" to="." method="_on_event_timer_timeout"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
