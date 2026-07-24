@@ -9,6 +9,7 @@ var Inv
 var BPTileMap
 var InvTileMap
 var CurentTileMap
+var CurentTileMapName
 var Hitbox
 var shape = [Vector2i(0,0)]
 var placed = false
@@ -21,6 +22,7 @@ func _enter_tree() -> void:
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
 	CurentTileMap = InvTileMap
+	CurentTileMapName = "InvMap"
 	Cooldown = get_meta("Cooldown")
 	RemainingCooldown = Cooldown
 	setUpShape()
@@ -121,7 +123,7 @@ func place(toX, toY, initialPlace = false):
 		return false
 	else:
 		return false
-	
+
 func setTileMap():
 	var BPPos = BPTileMap.getMousePos()
 	var InvPos  = InvTileMap.getMousePos()
@@ -130,6 +132,16 @@ func setTileMap():
 	if(BackpackCell != null):
 		Active = true
 		CurentTileMap = BPTileMap
+		CurentTileMapName = "BPMap"
 	else:
 		Active = false
 		CurentTileMap = InvTileMap
+		CurentTileMapName = "InvMap"
+
+func delete():
+	for cell in shape:
+		CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
+	queue_free()
+
+func getTileMap():
+	return CurentTileMapName
