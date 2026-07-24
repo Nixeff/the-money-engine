@@ -1,33 +1,87 @@
 [gd_scene format=3 uid="uid://1575wy3c00yl"]
 
 [ext_resource type="Script" uid="uid://daxfsshwhbcsf" path="res://Player_Field/shop.gd" id="1_iqmp8"]
+[ext_resource type="Script" uid="uid://c3yayyxqd04qj" path="res://ShopArea.gd" id="2_3ibhi"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="3_258ac"]
 
 [node name="Shop" type="Node2D" unique_id=479038850]
 script = ExtResource("1_iqmp8")
 
-[node name="Button" type="Button" parent="." unique_id=968191997]
+[node name="Slot1" type="Node2D" parent="." unique_id=220734631]
+script = ExtResource("2_3ibhi")
+metadata/Cost = 0.0
+
+[node name="DisplayLocation" type="TileMap" parent="Slot1" unique_id=1582879128]
+position = Vector2(128, 128)
+scale = Vector2(2, 2)
+tile_set = ExtResource("3_258ac")
+format = 2
+
+[node name="PurchaseButton" type="Button" parent="Slot1" unique_id=968191997]
 anchors_preset = -1
-offset_right = 37.0
-offset_bottom = 31.0
-text = "buy small block"
+offset_left = 184.0
+offset_top = 376.0
+offset_right = 264.0
+offset_bottom = 407.0
+text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
-[node name="Button2" type="Button" parent="." unique_id=401047354]
+[node name="Cost" type="Label" parent="Slot1" unique_id=1247902845]
+offset_left = 184.0
+offset_top = 408.0
+offset_right = 264.0
+offset_bottom = 448.0
+
+[node name="Slot2" type="Node2D" parent="." unique_id=977442060]
+script = ExtResource("2_3ibhi")
+metadata/Cost = 0.0
+
+[node name="DisplayLocation" type="TileMap" parent="Slot2" unique_id=2144446763]
+position = Vector2(320, 128)
+scale = Vector2(2, 2)
+tile_set = ExtResource("3_258ac")
+format = 2
+
+[node name="PurchaseButton" type="Button" parent="Slot2" unique_id=401047354]
 anchors_preset = -1
-offset_top = 38.0
-offset_right = 151.0
-offset_bottom = 69.0
-text = "buy medium block"
+offset_left = 376.0
+offset_top = 376.0
+offset_right = 456.0
+offset_bottom = 407.0
+text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
-[node name="Button3" type="Button" parent="." unique_id=592070859]
+[node name="Cost" type="Label" parent="Slot2" unique_id=1162535817]
+offset_left = 376.0
+offset_top = 409.0
+offset_right = 456.0
+offset_bottom = 448.0
+
+[node name="Slot3" type="Node2D" parent="." unique_id=1318635752]
+script = ExtResource("2_3ibhi")
+metadata/Cost = 0.0
+
+[node name="DisplayLocation" type="TileMap" parent="Slot3" unique_id=1856760740]
+position = Vector2(512, 128)
+scale = Vector2(2, 2)
+tile_set = ExtResource("3_258ac")
+format = 2
+
+[node name="PurchaseButton" type="Button" parent="Slot3" unique_id=592070859]
 anchors_preset = -1
-offset_top = 75.0
-offset_right = 110.0
-offset_bottom = 106.0
-text = "buy big block"
+offset_left = 568.0
+offset_top = 376.0
+offset_right = 648.0
+offset_bottom = 407.0
+text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
-[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[node name="Cost" type="Label" parent="Slot3" unique_id=1828131393]
+offset_left = 568.0
+offset_top = 408.0
+offset_right = 648.0
+offset_bottom = 448.0
+
+[connection signal="pressed" from="Slot1/PurchaseButton" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Slot2/PurchaseButton" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Slot3/PurchaseButton" to="." method="_on_button_3_pressed"]
