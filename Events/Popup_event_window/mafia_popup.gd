@@ -39,13 +39,12 @@ func _on_timer_timeout() -> void:
 	time -= 1
 	TimeLabel.text = str(time)
 	if time <= 0:
-			ComponentTimer.start()
-	    components = get_parent().get_parent().get_node("%Components").get_children()
-	    getRandComp()
-	    if interact != null:
-		      interact.delete()
-	    for comp in components:
-		      comp.changeActiveEvent(self)
-	    EventBord.visible = false
-	    queue_free()
-
+		ComponentTimer.start()
+		components = get_parent().get_parent().get_node("%Components").get_children()
+		getRandComp()
+		if interact != null:
+			interact.delete()
+		for comp in components:
+			comp.changeActiveEvent(self)
+		EventBord.visible = false
+		queue_free()

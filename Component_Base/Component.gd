@@ -70,12 +70,12 @@ func _process(delta: float) -> void:
 		position.y = get_global_mouse_position().y
 
 func _mouse_enter() -> void:
-	toolTip.toggleVisibility()
+	toolTip.changeVisibility(true)
 	toolTip.setUp(get_meta("Title", "Unamed"),get_meta("Desc", "Desc"))
 	Hovered = true
 
 func _mouse_exit() -> void:
-	toolTip.toggleVisibility()
+	toolTip.changeVisibility(false)
 	Hovered = false
 
 func addTimer(time):
@@ -127,7 +127,7 @@ func pickUp():
 			for cell in shape:
 				CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,false)
 
-func place(toX, toY, initialPlace = false):
+func place(toX, toY, initialPlace = false, returnToOrigin = false):
 	var canPlace = true
 	for cell in shape:
 		if(CurentTileMap == InvTileMap):
@@ -138,33 +138,30 @@ func place(toX, toY, initialPlace = false):
 			canPlace = false
 			break
 		if(targetCell.isFull):
-			print("Bad")
 			canPlace = false
 			break
 		else:
-			print("Good")
+			break
 	
 	if canPlace:
 		currentMainCell = Vector2i(toX,toY)
-		print(shape)
 		for cell in shape:
 			CurentTileMap.changeStatus(cell.x+toX,cell.y+toY,true)
-			print(cell.x+toX)
-			print(cell.y+toY)
-			print("----")	
 		var targetCell = CurentTileMap.getCell(toX,toY)
 		position.x = targetCell.posX
 		position.y = targetCell.posY
 		placed = true
 
 		return true
-	elif !initialPlace:
-		place(currentMainCell.x,currentMainCell.y)
+	elif !initialPlace && !returnToOrigin:
+		place(currentMainCell.x,currentMainCell.y, false, true)
 		for cell in shape:
 			CurentTileMap.changeStatus(cell.x+currentMainCell.x,cell.y+currentMainCell.y,true)
-
 		return false
-	else:
+	elif initialPlace && !returnToOrigin:
+		return false
+	elif returnToOrigin:
+		queue_free()
 		return false
 
 func setTileMap():

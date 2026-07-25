@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cslr8rhxmguos"]
 
+[ext_resource type="Script" uid="uid://xgjw1fhr715d" path="res://main.gd" id="1_c6i3y"]
 [ext_resource type="PackedScene" uid="uid://b8r362ed6k1y7" path="res://Player_Field/Backpack.tscn" id="1_uu6xs"]
+[ext_resource type="SpriteFrames" uid="uid://wgxb836vkwg1" path="res://art/new_sprite_frames.tres" id="2_c6i3y"]
 [ext_resource type="PackedScene" uid="uid://dtmdg2qopd824" path="res://Player_Field/Inventory.tscn" id="2_cm0pq"]
 [ext_resource type="PackedScene" uid="uid://do0bijdso1hvt" path="res://Player_Field/Timeline.tscn" id="3_3dxm6"]
 [ext_resource type="PackedScene" uid="uid://01yb3jv6ubq0" path="res://Player_Field/EventWindow.tscn" id="3_trn2v"]
@@ -13,23 +15,20 @@
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="10_20pc6"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
+script = ExtResource("1_c6i3y")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=755709518]
-z_index = -1402
-z_as_relative = false
-offset_left = -82.0
-offset_top = -115.0
-offset_right = 1198.0
-offset_bottom = 605.0
-mouse_behavior_recursive = 1
-color = Color(0.07058824, 0.22352941, 0.3019608, 1)
+[node name="Background" type="AnimatedSprite2D" parent="." unique_id=2065438563]
+position = Vector2(558.00006, 245.00002)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("2_c6i3y")
 
 [node name="Backpack" parent="." unique_id=526599056 instance=ExtResource("1_uu6xs")]
 unique_name_in_owner = true
+position = Vector2(-16, 17)
 
 [node name="Inventory" parent="." unique_id=1821533624 instance=ExtResource("2_cm0pq")]
 unique_name_in_owner = true
-position = Vector2(565, 0)
+position = Vector2(722, 17)
 
 [node name="EventBord" parent="." unique_id=1417091810 instance=ExtResource("3_wkp8b")]
 unique_name_in_owner = true
@@ -91,7 +90,9 @@ wait_time = 0.05
 
 [node name="Shop" parent="." unique_id=479038850 instance=ExtResource("4_trn2v")]
 unique_name_in_owner = true
-position = Vector2(135, 172)
+position = Vector2(571, 224)
+scale = Vector2(0.75, 0.75)
 
 [connection signal="ready" from="ComponentTimer" to="Components" method="_on_component_timer_ready"]
+[connection signal="timeout" from="ComponentTimer" to="." method="_on_component_timer_timeout"]
 [connection signal="timeout" from="ComponentTimer" to="Components" method="_on_component_timer_timeout"]
