@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://wgxb836vkwg1"]
+
+[ext_resource type="Texture2D" uid="uid://co46cku4s08gj" path="res://art/background1.png" id="1_3xsax"]
+[ext_resource type="Texture2D" uid="uid://0tbi86t6tess" path="res://art/background2.png" id="2_4qomm"]
+[ext_resource type="Texture2D" uid="uid://uxkek26o6j1s" path="res://art/background3.png" id="3_4qomm"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3xsax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4qomm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4qomm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]

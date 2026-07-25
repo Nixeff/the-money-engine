@@ -11,7 +11,10 @@ func getMousePos():
 	return local_to_map(Vector2i(gMousePosition.x-global_position.x, gMousePosition.y-global_position.y))
 	
 func changeStatus(X,Y,isFull):
-	Dic[str(Vector2(X,Y))].isFull = isFull
+	var targetCell = Dic.get((str(Vector2(X,Y))), null)
+	if targetCell == null:
+		return
+	targetCell.isFull = isFull
 	
 
 func _ready() -> void:
