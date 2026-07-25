@@ -2,13 +2,16 @@ extends StaticBody2D
 
 var Hovered = false
 var Active = false
+var ActiveEvent = null
 var Cooldown
 var RemainingCooldown
 var HasCooldown = false
 var BP
 var Inv
+var EV
 var BPTileMap
 var InvTileMap
+var EventTileMap
 var CurentTileMap
 var CurentTileMapName
 var Hitbox
@@ -22,8 +25,10 @@ func _enter_tree() -> void:
 	toolTip = get_parent().get_parent().get_node("%Tooltip")
 	BP = get_parent().get_parent().get_node("%Backpack")
 	Inv = get_parent().get_parent().get_node("%Inventory")
+	EV = get_parent().get_parent().get_node("%EventBord")
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
+	EventTileMap = EV.get_child(0)
 	CurentTileMap = InvTileMap
 	CurentTileMapName = "InvMap"
 	Cooldown = get_meta("Cooldown")
@@ -166,8 +171,14 @@ func place(toX, toY, initialPlace = false):
 func setTileMap():
 	var BPPos = BPTileMap.getMousePos()
 	var InvPos  = InvTileMap.getMousePos()
+	var EVPos = EventTileMap.getMousePos()
 	var BackpackCell = BPTileMap.getCell(BPPos.x/2,BPPos.y/2)
 	var InvenoryCell = InvTileMap.getCell(InvPos.x/2,InvPos.y/2)
+	var EventCell = EventTileMap.getCell(EVPos.x/2,EVPos.y/2)
+	if(EventCell != null):
+		if ActiveEvent != null:
+			ActiveEvent.Activate(self)
+			queue_free()
 	if(BackpackCell != null):
 		Active = true
 		CurentTileMap = BPTileMap
@@ -184,3 +195,9 @@ func delete():
 
 func getTileMap():
 	return CurentTileMapName
+
+func changeActiveEvent(Event):
+	if ActiveEvent == null:
+		ActiveEvent = Event
+	elif ActiveEvent == Event:
+		ActiveEvent = null

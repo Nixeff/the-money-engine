@@ -1,6 +1,6 @@
 extends Node2D
 
-const popups = {"Mad": preload("res://Events/Popup_event_window/MadScientistsPopup.tscn")}
+const popups = {"Mad": preload("res://Events/Popup_event_window/MadScientistsPopup.tscn"), "Mafia": preload("res://Events/Popup_event_window/MafiaPopup.tscn")}
 
 
 func _ready() -> void:

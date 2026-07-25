@@ -14,7 +14,6 @@ func getRandInvComp():
 				invComponents.append(comp) 
 			if invComponents.size() > 0:
 				interact = invComponents[randi_range(0,invComponents.size()-1)]
-		
 
 func effect():
 	super()
