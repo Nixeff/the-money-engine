@@ -1,15 +1,28 @@
 [gd_scene format=3 uid="uid://c71vo0duv5p0k"]
 
 [ext_resource type="Script" uid="uid://dngpgqm5yeycg" path="res://Events/IRS_event.gd" id="1_nblpo"]
-[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_undda"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_cwu2v"]
 
 [node name="take_money_Event" type="Area2D" unique_id=1065284898]
 script = ExtResource("1_nblpo")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1620442171]
-texture = ExtResource("2_undda")
-
 [node name="Timer" type="Timer" parent="." unique_id=1854402700]
 autostart = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1386922211]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 14, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0, 15, 0, 1, 0, 0, 0)
+tile_set = ExtResource("2_cwu2v")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1477609293]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_cwu2v")
+
+[node name="RemainingTime" type="Label" parent="." unique_id=1915216220]
+offset_left = 72.0
+offset_top = 16.0
+offset_right = 168.0
+offset_bottom = 48.0
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

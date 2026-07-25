@@ -1,15 +1,28 @@
 [gd_scene format=3 uid="uid://bagrldb4o7cix"]
 
 [ext_resource type="Script" uid="uid://b23b1sw2lj8sw" path="res://Events/thief_event.gd" id="1_5c68s"]
-[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_81irn"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_gbimq"]
 
 [node name="thief_event" type="Area2D" unique_id=867684258]
 script = ExtResource("1_5c68s")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1379003759]
-texture = ExtResource("2_81irn")
-
 [node name="Timer" type="Timer" parent="." unique_id=1276856989]
 autostart = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1604193198]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 14, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0, 15, 0, 1, 0, 0, 0)
+tile_set = ExtResource("2_gbimq")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=2101691878]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 15, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_gbimq")
+
+[node name="RemainingTime" type="Label" parent="." unique_id=297859539]
+offset_left = 72.0
+offset_top = 16.0
+offset_right = 168.0
+offset_bottom = 48.0
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

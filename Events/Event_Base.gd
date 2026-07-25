@@ -6,6 +6,7 @@ var speed
 var grace = false
 var distance = 1150
 @onready var eventWindow = get_parent().get_parent().get_node("%EventWindow")
+@onready var timeText = get_node("RemainingTime")
 
 func _process(delta: float) -> void:
 	var direction = Vector2.LEFT
@@ -20,6 +21,9 @@ func effect():
 func changeTime(newTime):
 	time += newTime
 	speed = distance/time
+
+func updateTimeText():
+	timeText.text = str(time)
 
 func changeGrace():
 	if grace:
