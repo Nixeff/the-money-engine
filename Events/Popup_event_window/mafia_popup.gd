@@ -1,0 +1,41 @@
+extends Popup
+
+var time
+var components
+var EventBord
+var interact
+
+func _ready() -> void:
+	components = get_parent().get_parent().get_node("%Components").get_children()
+	EventBord = get_parent().get_parent().get_node("%EventBord").get_child(0)
+	EventBord.visible = true
+	for comp in components:
+		comp.changeActiveEvent(self)
+	time = 5
+
+
+func getRandComp():
+	if components.size() > 0:
+		interact = components[randi_range(0,components.size()-1)]
+
+
+func _on_visibility_changed() -> void:
+	visible = true
+
+func Activate(chosenComp):
+	chosenComp.delete()
+	for comp in components:
+		comp.changeActiveEvent(self)
+	EventBord.visible = false
+	queue_free()
+
+
+func _on_timer_timeout() -> void:
+	components = get_parent().get_parent().get_node("%Components").get_children()
+	getRandComp()
+	if interact != null:
+		interact.delete()
+	for comp in components:
+		comp.changeActiveEvent(self)
+	EventBord.visible = false
+	queue_free()

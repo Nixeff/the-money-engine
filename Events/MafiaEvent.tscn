@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://k3lftmqjocrx"]
+
+[ext_resource type="Script" uid="uid://b0apb01hew3wn" path="res://Events/mafia_event.gd" id="1_rtmps"]
+[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_ynvck"]
+
+[node name="MafiaEvent" type="Area2D" unique_id=1779727498]
+script = ExtResource("1_rtmps")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1669551748]
+texture = ExtResource("2_ynvck")
+
+[node name="Timer" type="Timer" parent="." unique_id=997543883]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

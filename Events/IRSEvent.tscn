@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c71vo0duv5p0k"]
 
-[ext_resource type="Script" uid="uid://dngpgqm5yeycg" path="res://Events/take_money_event.gd" id="1_nblpo"]
+[ext_resource type="Script" uid="uid://dngpgqm5yeycg" path="res://Events/IRS_event.gd" id="1_nblpo"]
 [ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_undda"]
 
 [node name="take_money_Event" type="Area2D" unique_id=1065284898]

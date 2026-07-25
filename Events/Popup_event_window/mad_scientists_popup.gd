@@ -8,7 +8,7 @@ var madLabel
 func _ready() -> void:
 	interact = get_parent().get_parent().get_node("%Components")
 	madLabel = get_node("MadLabel")
-	componentTypes = ["Small", "Medium", "Large"]
+	componentTypes = ["Small", "Medium", "Large", "TheBigOne", "SlipstreamGen", "SmallBuff"]
 	decidedComp = randi_range(0,componentTypes.size()-1)
 	madLabel.text = "Do you want a " + (componentTypes[decidedComp]) + " component?"
 	visible = true
