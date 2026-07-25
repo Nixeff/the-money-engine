@@ -11,7 +11,8 @@ func _ready() -> void:
 	player = get_node("%Player")	
 	Components = get_node("%Components")
 	ShopSlots = {"1": get_node("Slot1"),"2":get_node("Slot2"),"3":get_node("Slot3")}
-	setUpShops(Shopitems[randf_range(0,Shopitems.size()-1)],Shopitems[randf_range(0,Shopitems.size()-1)],Shopitems[randf_range(0,Shopitems.size()-1)])
+	
+	setUpShops(Shopitems[randf_range(0,Shopitems.size())],Shopitems[randf_range(0,Shopitems.size())],Shopitems[randf_range(0,Shopitems.size())])
 
 func setUpShops(item1,item2,item3): ## example of Item = {"Name":"Small","Cost":5,"Shape":[Vector2(0,1)]}
 	ShopSlots["1"].setUpShop(item1["Name"],item1["Cost"],item1["Shape"])
