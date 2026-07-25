@@ -21,8 +21,9 @@ offset_left = 18.0
 offset_top = 11.0
 offset_right = 238.0
 offset_bottom = 69.0
-text = "Give a component or I will
-take one random component"
+text = "The Godfather demands a
+component or we will
+stop your income for a time."
 
 [node name="TimeLabel" type="Label" parent="." unique_id=245432469]
 offset_left = 120.0
