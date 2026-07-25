@@ -65,7 +65,6 @@ func _process(delta: float) -> void:
 		position.y = get_global_mouse_position().y
 
 func _mouse_enter() -> void:
-	
 	toolTip.toggleVisibility()
 	toolTip.setUp(get_meta("Title", "Unamed"),get_meta("Desc", "Desc"))
 	Hovered = true

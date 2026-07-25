@@ -13,13 +13,17 @@ metadata/Cooldown = 20.0
 metadata/Title = "Small Money Gen"
 metadata/Desc = "Produces 1 coin every 1 Second"
 
-[node name="TileMap" type="TileMap" parent="." unique_id=34713093]
-scale = Vector2(2, 2)
-tile_set = ExtResource("1_q5bov")
-rendering_quadrant_size = 32
-format = 2
-layer_0/tile_data = PackedInt32Array(0, 0, 2)
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1646882284]
 position = Vector2(32, 32)
 shape = SubResource("RectangleShape2D_lgr22")
+
+[node name="Background" type="TileMapLayer" parent="." unique_id=18975050]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 4, 0, 0, 0)
+tile_set = ExtResource("1_q5bov")
+
+[node name="Foreground" type="TileMapLayer" parent="." unique_id=453150491]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0)
+tile_set = ExtResource("1_q5bov")
+rendering_quadrant_size = 32

@@ -17,8 +17,7 @@ metadata/Desc = "Allows suronding components to produce 1 extra coin"
 position = Vector2(32, 32)
 shape = SubResource("RectangleShape2D_g4v7s")
 
-[node name="TileMap" type="TileMap" parent="." unique_id=1732315003]
+[node name="TileMap" type="TileMapLayer" parent="." unique_id=990494157]
 scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 5, 0, 0, 0)
 tile_set = ExtResource("2_qe0lp")
-format = 2
-layer_0/tile_data = PackedInt32Array(0, 0, 3)
