@@ -8,37 +8,37 @@
 [node name="MadScientistsPopup" type="Popup" unique_id=905496916]
 oversampling_override = 1.0
 initial_position = 2
-size = Vector2i(256, 192)
+size = Vector2i(256, 256)
 visible = true
 script = ExtResource("1_ochak")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1578917229]
 scale = Vector2(2, 2)
-tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAIAAAAPAAwAAAAAAAEAAAANAA8AAAACAAIAAAAOAA8AAAABAAIAAAAOAA8AAAADAAIAAAAPAA0AAAADAAAAAAAOAA0AAAABAAEAAAAPAA4AAAACAAEAAAAPAA4AAAADAAEAAAANAA4AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAA=")
+tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAEAAAANAA8AAAADAAAAAAAOAA0AAAABAAEAAAAPAA4AAAACAAEAAAAPAA4AAAADAAEAAAANAA4AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAAAAAIAAAANAA8AAAADAAMAAAAPAA0AAAABAAMAAAAOAA8AAAACAAMAAAAOAA8AAAABAAIAAAAPAA4AAAACAAIAAAAPAA4AAAADAAIAAAANAA4AAAAAAAMAAAAPAAwAAAA=")
 tile_set = ExtResource("2_ochak")
 
 [node name="TextLabel" type="Label" parent="." unique_id=1564411059]
-custom_maximum_size = Vector2(220, 100)
-offset_left = 20.0
-offset_top = 11.0
-offset_right = 235.0
-offset_bottom = 71.0
+custom_maximum_size = Vector2(220, 150)
+offset_left = 19.0
+offset_top = 27.0
+offset_right = 234.0
+offset_bottom = 127.0
 text = "Press button for free candy"
 label_settings = SubResource("LabelSettings_ochak")
 autowrap_mode = 2
 
 [node name="TimeLabel" type="Label" parent="." unique_id=1953792786]
-offset_left = 124.0
-offset_top = 158.0
-offset_right = 135.0
-offset_bottom = 181.0
+offset_left = 126.0
+offset_top = 220.0
+offset_right = 137.0
+offset_bottom = 243.0
 text = "5"
 
 [node name="Button" type="Button" parent="." unique_id=100971811]
-offset_left = 53.0
-offset_top = 97.0
-offset_right = 207.0
-offset_bottom = 156.0
+offset_left = 54.0
+offset_top = 154.0
+offset_right = 208.0
+offset_bottom = 213.0
 text = "Take"
 
 [node name="Timer" type="Timer" parent="." unique_id=1780036835]

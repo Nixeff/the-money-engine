@@ -1,0 +1,1 @@
+[{"Name":"Small","Cost":5,"Shape":[[0,1]]}, {"Name":"Medium","Cost":10,"Shape":[[0,1],[0,2]]}, {"Name":"Large","Cost":20,"Shape":[[0,1],[0,2],[1,2],[1,1]]}]
