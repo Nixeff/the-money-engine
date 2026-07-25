@@ -1,15 +1,28 @@
 [gd_scene format=3 uid="uid://mqo8u2yaaqk5"]
 
 [ext_resource type="Script" uid="uid://dodreameckjwo" path="res://Events/mad_scientists_event.gd" id="1_ktcol"]
-[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="2_do2y0"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_qw6os"]
 
 [node name="mad_scientists_event" type="Area2D" unique_id=29709141]
 script = ExtResource("1_ktcol")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=248335601]
-texture = ExtResource("2_do2y0")
-
 [node name="Timer" type="Timer" parent="." unique_id=2132949222]
 autostart = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=598003841]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 14, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0, 15, 0, 1, 0, 0, 0)
+tile_set = ExtResource("2_qw6os")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1882688787]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 0, 0, 0, 0)
+tile_set = ExtResource("2_qw6os")
+
+[node name="RemainingTime" type="Label" parent="." unique_id=1993918889]
+offset_left = 72.0
+offset_top = 16.0
+offset_right = 168.0
+offset_bottom = 48.0
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

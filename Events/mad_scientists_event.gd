@@ -10,4 +10,5 @@ func effect():
 
 func _on_timer_timeout() -> void:
 	time -= 1
+	updateTimeText()
 	distance -= speed
