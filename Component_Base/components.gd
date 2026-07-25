@@ -20,7 +20,7 @@ func _on_component_timer_timeout() -> void:
 	addTime(0.05)
 	
 func _ready() -> void:
-	createComponent("SlipstreamGen")
+	createComponent("TheBigOne")
 
 
 func _on_component_timer_ready() -> void:

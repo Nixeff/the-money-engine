@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://1575wy3c00yl" path="res://Player_Field/Shop.tscn" id="4_trn2v"]
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://Player_Field/money.gd" id="5_fos0i"]
 [ext_resource type="PackedScene" uid="uid://db8webohthdo1" path="res://Tooltip.tscn" id="7_trn2v"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="10_20pc6"]
 [ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="10_wkp8b"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
@@ -53,13 +54,22 @@ offset_top = 1.0
 offset_right = 41.0
 offset_bottom = 41.0
 
+[node name="TileMapLayer" type="TileMapLayer" parent="UI" unique_id=507831041]
+modulate = Color(0.3132133, 0.725881, 0.34177846, 1)
+position = Vector2(-82.585, -115.335)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 15, 0, 15, 0, 0, 0)
+tile_set = ExtResource("10_20pc6")
+
 [node name="Money" type="Label" parent="UI" unique_id=1203873620]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = -81.0
-offset_top = -114.0
-offset_right = 93.0
-offset_bottom = -37.0
+offset_left = -80.0
+offset_top = -106.0
+offset_right = -21.0
+offset_bottom = -63.0
+horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("5_fos0i")
 
 [node name="Tooltip" parent="UI" unique_id=318492739 instance=ExtResource("7_trn2v")]
