@@ -1,10 +1,17 @@
-[gd_scene format=3 uid="uid://do0bijdso1hvt"]
+[gd_scene format=4 uid="uid://do0bijdso1hvt"]
 
 [ext_resource type="Script" uid="uid://b783k5j1ouw2g" path="res://Player_Field/timeline.gd" id="1_g5xg4"]
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://Player_Field/money.gd" id="2_gxipm"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="3_twqk8"]
 
 [node name="Timeline" type="Node2D" unique_id=484185324]
 script = ExtResource("1_g5xg4")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1460470675]
+position = Vector2(-22.165, 0)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAADAAAAAAANAAMAAAAEAAAAAAAOAAMAAAAFAAAAAAAOAAMAAAAGAAAAAAAOAAMAAAAHAAAAAAAOAAMAAAAIAAAAAAAOAAMAAAAJAAAAAAAOAAMAAAAKAAAAAAAOAAMAAAALAAAAAAAOAAMAAAAMAAAAAAAOAAMAAAAPAAAAAAAOAAMAAAAOAAAAAAAOAAMAAAANAAAAAAAOAAMAAAAQAAAAAAAOAAMAAAASAAAAAAAPAAMAAAARAAAAAAAOAAMAAAA=")
+tile_set = ExtResource("3_twqk8")
 
 [node name="Label" type="Label" parent="." unique_id=1173933225]
 offset_right = 40.0

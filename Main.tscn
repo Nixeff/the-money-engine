@@ -33,7 +33,7 @@ unique_name_in_owner = true
 position = Vector2(1000, 60)
 
 [node name="Timeline" parent="." unique_id=484185324 instance=ExtResource("3_3dxm6")]
-position = Vector2(0, -71)
+position = Vector2(0, -115.43)
 
 [node name="EventWindow" parent="." unique_id=1895926673 instance=ExtResource("3_trn2v")]
 unique_name_in_owner = true
