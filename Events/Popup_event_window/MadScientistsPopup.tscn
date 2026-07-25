@@ -29,20 +29,21 @@ autowrap_mode = 2
 
 [node name="TimeLabel" type="Label" parent="." unique_id=1953792786]
 offset_left = 124.0
-offset_top = 149.0
+offset_top = 158.0
 offset_right = 135.0
-offset_bottom = 172.0
+offset_bottom = 181.0
 text = "5"
 
 [node name="Button" type="Button" parent="." unique_id=100971811]
-offset_left = 51.0
-offset_top = 71.0
-offset_right = 205.0
-offset_bottom = 130.0
-text = "Yes"
+offset_left = 53.0
+offset_top = 97.0
+offset_right = 207.0
+offset_bottom = 156.0
+text = "Take"
 
 [node name="Timer" type="Timer" parent="." unique_id=1780036835]
 autostart = true
 
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
