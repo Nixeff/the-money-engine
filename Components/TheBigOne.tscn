@@ -17,8 +17,16 @@ metadata/Desc = "Produces 0.5 coins when ANY cooldown component produces"
 position = Vector2(64, 64)
 shape = SubResource("RectangleShape2D_g4v7s")
 
-[node name="TileMap" type="TileMap" parent="." unique_id=1732315003]
+[node name="Background" type="TileMapLayer" parent="." unique_id=162179032]
 scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 5, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 6, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 6, 0, 0, 0)
 tile_set = ExtResource("2_l6shf")
-format = 2
-layer_0/tile_data = PackedInt32Array(0, 131072, 3, 65537, 65536, 2, 1, 65536, 3, 65536, 131072, 2)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1216462938]
+position = Vector2(64, 64)
+
+[node name="Foreground" type="TileMapLayer" parent="Node2D" unique_id=196912366]
+position = Vector2(-64, -64)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 7, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 8, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 8, 0, 0, 0)
+tile_set = ExtResource("2_l6shf")

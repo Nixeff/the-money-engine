@@ -17,8 +17,12 @@ metadata/Desc = "Produces 5 coins per 2.5 seconds"
 position = Vector2(32, 62)
 shape = SubResource("RectangleShape2D_g4v7s")
 
-[node name="TileMap" type="TileMap" parent="." unique_id=1732315003]
+[node name="Background" type="TileMapLayer" parent="." unique_id=226882228]
 scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 5, 0, 2, 0, 0, 0)
 tile_set = ExtResource("1_48eo7")
-format = 2
-layer_0/tile_data = PackedInt32Array(0, 0, 3, 65536, 0, 4)
+
+[node name="TileMap" type="TileMapLayer" parent="." unique_id=482067949]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 4, 0, 0, 0)
+tile_set = ExtResource("1_48eo7")

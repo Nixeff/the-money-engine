@@ -11,14 +11,18 @@ input_pickable = true
 script = ExtResource("1_et40p")
 metadata/Cooldown = 100.0
 metadata/Title = "Large Generator"
-metadata/Desc = "Generates 10 coins every 5 seconds"
-
-[node name="TileMap" type="TileMap" parent="." unique_id=1705746685]
-scale = Vector2(2, 2)
-tile_set = ExtResource("2_et40p")
-format = 2
-layer_0/tile_data = PackedInt32Array(0, 65536, 2, 1, 131072, 2, 65537, 131072, 3, 65536, 65536, 3)
+metadata/Desc = "Generates 20 coins every 5 seconds"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1077209304]
 position = Vector2(64, 64)
 shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Background" type="TileMapLayer" parent="." unique_id=1096762734]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 5, 0, 2, 0, 0, 0, 1, 0, 1, 0, 0, 0, 5, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 5, 0, 2, 0, 0, 0)
+tile_set = ExtResource("2_et40p")
+
+[node name="TileMap" type="TileMapLayer" parent="." unique_id=575055029]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0, 0, 0, 1, 0, 1, 0, 0, 0, 2, 0, 3, 0, 0, 0)
+tile_set = ExtResource("2_et40p")

@@ -11,14 +11,22 @@ input_pickable = true
 script = ExtResource("1_xdbvs")
 metadata/Cooldown = 0.0
 metadata/Title = "Slipstream Gen"
-metadata/Desc = "Produces 1 coin when surrounding cooldown gens produce"
+metadata/Desc = "Produces 1 coin when surrounding cooldown component produce"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
 position = Vector2(32, 32)
 shape = SubResource("RectangleShape2D_g4v7s")
 
-[node name="TileMap" type="TileMap" parent="." unique_id=1732315003]
+[node name="TileMap" type="TileMapLayer" parent="." unique_id=744298375]
 scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 4, 0, 0, 0)
 tile_set = ExtResource("2_4pv66")
-format = 2
-layer_0/tile_data = PackedInt32Array(0, 65536, 2)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1384438251]
+position = Vector2(32, 32)
+
+[node name="Foreground" type="TileMapLayer" parent="Node2D" unique_id=1098790762]
+position = Vector2(-32, -32)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 4, 0, 0, 0)
+tile_set = ExtResource("2_4pv66")
