@@ -36,4 +36,4 @@ func _process(delta: float) -> void:
 
 func effect(modifier):
 	super(modifier)
-	player.addMoney(10+modifier.MoneyGainModifier)
+	player.addMoney(20+modifier.MoneyGainModifier)

@@ -11,7 +11,7 @@ input_pickable = true
 script = ExtResource("1_xdbvs")
 metadata/Cooldown = 0.0
 metadata/Title = "Slipstream Gen"
-metadata/Desc = "Produces 1 coin when surrounding cooldown gens produce"
+metadata/Desc = "Produces 1 coin when surrounding cooldown component produce"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
 position = Vector2(32, 32)

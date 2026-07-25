@@ -11,7 +11,7 @@ input_pickable = true
 script = ExtResource("1_et40p")
 metadata/Cooldown = 100.0
 metadata/Title = "Large Generator"
-metadata/Desc = "Generates 10 coins every 5 seconds"
+metadata/Desc = "Generates 20 coins every 5 seconds"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1077209304]
 position = Vector2(64, 64)
