@@ -12,6 +12,7 @@ script = ExtResource("1_et40p")
 metadata/Cooldown = 100.0
 metadata/Title = "Large Generator"
 metadata/Desc = "Generates 20 coins every 5 seconds"
+metadata/Cost = 20.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1077209304]
 position = Vector2(64, 64)
