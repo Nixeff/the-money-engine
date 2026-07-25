@@ -1,6 +1,7 @@
 extends Popup
 
 var time
+var TimeLabel
 var components
 var EventBord
 var interact
@@ -9,6 +10,7 @@ var interact
 func _ready() -> void:
 	components = get_parent().get_parent().get_node("%Components").get_children()
 	EventBord = get_parent().get_parent().get_node("%EventBord").get_child(0)
+	TimeLabel = get_node("TimeLabel")
 	EventBord.visible = true
 	for comp in components:
 		comp.changeActiveEvent(self)
@@ -34,12 +36,16 @@ func Activate(chosenComp):
 
 
 func _on_timer_timeout() -> void:
-	ComponentTimer.start()
-	components = get_parent().get_parent().get_node("%Components").get_children()
-	getRandComp()
-	if interact != null:
-		interact.delete()
-	for comp in components:
-		comp.changeActiveEvent(self)
-	EventBord.visible = false
-	queue_free()
+	time -= 1
+	TimeLabel.text = str(time)
+	if time <= 0:
+			ComponentTimer.start()
+	    components = get_parent().get_parent().get_node("%Components").get_children()
+	    getRandComp()
+	    if interact != null:
+		      interact.delete()
+	    for comp in components:
+		      comp.changeActiveEvent(self)
+	    EventBord.visible = false
+	    queue_free()
+

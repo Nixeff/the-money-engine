@@ -1,30 +1,47 @@
-[gd_scene format=3 uid="uid://bsl4u67qnimsf"]
+[gd_scene format=4 uid="uid://bsl4u67qnimsf"]
 
 [ext_resource type="Script" uid="uid://d3ppmvia70xap" path="res://Events/Popup_event_window/mad_scientists_popup.gd" id="1_ochak"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_ochak"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ochak"]
 
 [node name="MadScientistsPopup" type="Popup" unique_id=905496916]
 oversampling_override = 1.0
 initial_position = 2
-size = Vector2i(215, 100)
+size = Vector2i(256, 192)
 visible = true
 script = ExtResource("1_ochak")
 
-[node name="MadLabel" type="Label" parent="." unique_id=1564411059]
-offset_left = 4.0
-offset_top = 4.0
-offset_right = 230.0
-offset_bottom = 121.0
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1578917229]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAIAAAAPAAwAAAAAAAEAAAANAA8AAAACAAIAAAAOAA8AAAABAAIAAAAOAA8AAAADAAIAAAAPAA0AAAADAAAAAAAOAA0AAAABAAEAAAAPAA4AAAACAAEAAAAPAA4AAAADAAEAAAANAA4AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAA=")
+tile_set = ExtResource("2_ochak")
+
+[node name="TextLabel" type="Label" parent="." unique_id=1564411059]
+custom_maximum_size = Vector2(220, 100)
+offset_left = 20.0
+offset_top = 11.0
+offset_right = 235.0
+offset_bottom = 71.0
 text = "Press button for free candy"
+label_settings = SubResource("LabelSettings_ochak")
+autowrap_mode = 2
+
+[node name="TimeLabel" type="Label" parent="." unique_id=1953792786]
+offset_left = 124.0
+offset_top = 149.0
+offset_right = 135.0
+offset_bottom = 172.0
+text = "5"
 
 [node name="Button" type="Button" parent="." unique_id=100971811]
-offset_left = 34.0
-offset_top = 37.0
-offset_right = 188.0
-offset_bottom = 96.0
+offset_left = 51.0
+offset_top = 71.0
+offset_right = 205.0
+offset_bottom = 130.0
 text = "Yes"
 
 [node name="Timer" type="Timer" parent="." unique_id=1780036835]
-wait_time = 5.0
 autostart = true
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -3,20 +3,29 @@ extends Popup
 var componentTypes
 var interact
 var decidedComp
-var madLabel
+var TextLabel
+var TimeLabel
+var time
 
 func _ready() -> void:
+	time = 5
+	
 	interact = get_parent().get_parent().get_node("%Components")
-	madLabel = get_node("MadLabel")
+	TextLabel = get_node("TextLabel")
+	TimeLabel = get_node("TimeLabel")
 	componentTypes = ["Small", "Medium", "Large", "TheBigOne", "SlipstreamGen", "SmallBuff"]
 	decidedComp = randi_range(0,componentTypes.size()-1)
-	madLabel.text = "Do you want a " + (componentTypes[decidedComp]) + " component?"
+	TextLabel.text = "Do you want a " + (componentTypes[decidedComp]) + " component?"
+	TimeLabel.text = str(time)
 	visible = true
 
 
 func _on_timer_timeout() -> void:
-	interact.createComponent(componentTypes[randi_range(0,componentTypes.size()-1)])
-	queue_free()
+	time -= 1
+	TimeLabel.text = str(time)
+	if time <= 0:
+		interact.createComponent(componentTypes[randi_range(0,componentTypes.size()-1)])
+		queue_free()
 
 
 func _on_button_pressed() -> void:
