@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cl5ok7gehou5l"]
+
+[ext_resource type="Script" uid="uid://dfc6054xrdqx2" path="res://Player_Field/start_menu.gd" id="1_wtsm8"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wtsm8"]
+font_size = 64
+
+[node name="StartMenu" type="Node2D" unique_id=1365220854]
+script = ExtResource("1_wtsm8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=259102937]
+offset_left = -639.0
+offset_top = -360.0
+offset_right = 638.0
+offset_bottom = 356.0
+color = Color(0.07091961, 0.2238704, 0.3018759, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1266551542]
+modulate = Color(0, 0, 0, 1)
+offset_left = -282.0
+offset_top = -211.0
+offset_right = 282.0
+offset_bottom = -123.0
+text = "The Money Engine"
+label_settings = SubResource("LabelSettings_wtsm8")
+
+[node name="Button" type="Button" parent="." unique_id=961927298]
+offset_left = -24.0
+offset_top = 23.0
+offset_right = 22.0
+offset_bottom = 54.0
+text = "Start"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1595416642]
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
