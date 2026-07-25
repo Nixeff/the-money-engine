@@ -1,23 +1,37 @@
-[gd_scene format=3 uid="uid://bwlwcka2ur3sq"]
+[gd_scene format=4 uid="uid://bwlwcka2ur3sq"]
 
 [ext_resource type="Script" uid="uid://cy1llb4sdcm4c" path="res://Events/Popup_event_window/mafia_popup.gd" id="1_0ng6n"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_mm73x"]
 
 [node name="MafiaPopup" type="Popup" unique_id=421526490]
 oversampling_override = 1.0
 position = Vector2i(1000, 100)
-size = Vector2i(225, 50)
+size = Vector2i(256, 128)
 visible = true
 script = ExtResource("1_0ng6n")
 
-[node name="Label" type="Label" parent="." unique_id=179688344]
-offset_left = -1.0
-offset_right = 225.0
-offset_bottom = 49.0
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=885710916]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAEAAAAPAAwAAAADAAAAAAAOAA0AAAABAAEAAAAOAA8AAAACAAEAAAAOAA8AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAADAAEAAAAPAA0AAAA=")
+tile_set = ExtResource("2_mm73x")
+
+[node name="TextLabel" type="Label" parent="." unique_id=179688344]
+custom_maximum_size = Vector2(220, 100)
+offset_left = 18.0
+offset_top = 11.0
+offset_right = 238.0
+offset_bottom = 69.0
 text = "Give a component or I will
 take one random component"
 
+[node name="TimeLabel" type="Label" parent="." unique_id=245432469]
+offset_left = 120.0
+offset_top = 88.0
+offset_right = 130.0
+offset_bottom = 111.0
+text = "5"
+
 [node name="Timer" type="Timer" parent="." unique_id=1359482433]
-wait_time = 5.0
 autostart = true
 
 [connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
