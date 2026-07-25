@@ -11,23 +11,18 @@
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://Player_Field/money.gd" id="5_fos0i"]
 [ext_resource type="PackedScene" uid="uid://db8webohthdo1" path="res://Tooltip.tscn" id="7_trn2v"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="10_20pc6"]
-[ext_resource type="Texture2D" uid="uid://bj1a1gkqndbg1" path="res://icon.svg" id="10_wkp8b"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=755709518]
+z_index = -1402
+z_as_relative = false
 offset_left = -82.0
 offset_top = -115.0
 offset_right = 1198.0
 offset_bottom = 605.0
+mouse_behavior_recursive = 1
 color = Color(0.07058824, 0.22352941, 0.3019608, 1)
-
-[node name="Background" type="Sprite2D" parent="." unique_id=1450887830]
-visible = false
-modulate = Color(0.46626323, 0.80887884, 0.8626084, 1)
-position = Vector2(696, 2809)
-scale = Vector2(27.437498, 49.253048)
-texture = ExtResource("10_wkp8b")
 
 [node name="Backpack" parent="." unique_id=526599056 instance=ExtResource("1_uu6xs")]
 unique_name_in_owner = true
