@@ -3,7 +3,6 @@ extends Popup
 var componentTypes
 var interact
 var decidedComp
-var buttonPresed
 var madLabel
 
 func _ready() -> void:
@@ -11,7 +10,7 @@ func _ready() -> void:
 	madLabel = get_node("MadLabel")
 	componentTypes = ["Small", "Medium", "Large"]
 	decidedComp = randi_range(0,componentTypes.size()-1)
-	madLabel.changeText(componentTypes[decidedComp])
+	madLabel.text = "Do you want a " + (componentTypes[decidedComp]) + " component?"
 	visible = true
 
 
