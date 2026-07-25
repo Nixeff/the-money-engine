@@ -4,6 +4,7 @@ var time
 var components
 var EventBord
 var interact
+@onready var ComponentTimer = get_parent().get_parent().get_node("ComponentTimer") 
 
 func _ready() -> void:
 	components = get_parent().get_parent().get_node("%Components").get_children()
@@ -12,6 +13,7 @@ func _ready() -> void:
 	for comp in components:
 		comp.changeActiveEvent(self)
 	time = 5
+	ComponentTimer.stop()
 
 
 func getRandComp():
@@ -23,6 +25,7 @@ func _on_visibility_changed() -> void:
 	visible = true
 
 func Activate(chosenComp):
+	ComponentTimer.start()
 	chosenComp.delete()
 	for comp in components:
 		comp.changeActiveEvent(self)
@@ -31,6 +34,7 @@ func Activate(chosenComp):
 
 
 func _on_timer_timeout() -> void:
+	ComponentTimer.start()
 	components = get_parent().get_parent().get_node("%Components").get_children()
 	getRandComp()
 	if interact != null:
