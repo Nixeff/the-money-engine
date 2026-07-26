@@ -14,11 +14,11 @@ func addMoney(number):
 	money+=number
 
 func lose():
+	Stats.timeElipsed = timeElipsed
+	Stats.totalMoneyEarned = totalMoneyEarned
 	CompTimer.stop()
 	Timeline.queue_free()
-	print("You lost")
-	print(totalMoneyEarned)
-	print(timeElipsed)
+	get_tree().change_scene_to_file("res://LoseScreen.tscn")
 
 func takeMoney(number):
 	money-=number
