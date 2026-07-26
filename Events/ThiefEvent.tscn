@@ -2,8 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b23b1sw2lj8sw" path="res://Events/thief_event.gd" id="1_5c68s"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_gbimq"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_yc6pp"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_gtw2h"]
 
 [node name="thief_event" type="Area2D" unique_id=867684258]
 script = ExtResource("1_5c68s")
@@ -23,6 +22,4 @@ offset_left = 72.0
 offset_top = 16.0
 offset_right = 168.0
 offset_bottom = 48.0
-label_settings = SubResource("LabelSettings_yc6pp")
-
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+label_settings = ExtResource("3_gtw2h")
