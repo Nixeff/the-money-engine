@@ -5,19 +5,35 @@ var Components
 var ShopSlots = {}
 var FILE_PATH = "res://Json/Component_stats.json"
 var Shopitems
+var Common = []
+var Rare = []
 
 func _ready() -> void:
 	JsonOpener()
 	player = get_node("%Player")	
 	Components = get_node("%Components")
 	ShopSlots = {"1": get_node("Slot1"),"2":get_node("Slot2"),"3":get_node("Slot3")}
+	for item in Shopitems:
+		if item["Rarity"] == "Rare":
+			Rare.append(item)
+		else:
+			Common.append(item)
 	
-	setUpShops(Shopitems[randf_range(0,Shopitems.size())],Shopitems[randf_range(0,Shopitems.size())],Shopitems[randf_range(0,Shopitems.size())])
+	setUpShops(roleRarity(),roleRarity(),roleRarity())
 
 func setUpShops(item1,item2,item3): ## example of Item = {"Name":"Small","Cost":5,"Shape":[Vector2(0,1)]}
 	ShopSlots["1"].setUpShop(item1["Name"],item1["Cost"],item1["Shape"])
 	ShopSlots["2"].setUpShop(item2["Name"],item2["Cost"],item2["Shape"])
 	ShopSlots["3"].setUpShop(item3["Name"],item3["Cost"],item3["Shape"])
+
+func roleRarity():
+	var Rarity = randi_range(1,10)
+	var item
+	if Rarity >= 8:
+		item = Rare[randi_range(0,2)]
+	else:
+		item = Common[randi_range(0,2)]
+	return item
 
 func JsonOpener():
 	var json = JSON.new()
@@ -40,7 +56,7 @@ func toggelShowShop():
 		visible = false
 	else:
 		visible = true
-		setUpShops(Shopitems[randf_range(0,Shopitems.size()-1)],Shopitems[randf_range(0,Shopitems.size()-1)],Shopitems[randf_range(0,Shopitems.size()-1)])
+		setUpShops(roleRarity(),roleRarity(),roleRarity())
 
 func _on_button_pressed() -> void:
 	Components.createComponent(ShopSlots["1"].getItem())
