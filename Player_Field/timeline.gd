@@ -22,7 +22,7 @@ func _process(delta: float) -> void:
 		acivateGrace()
 	if spawntime <= 0:
 		spawn_event(randi_range(1,events.size()))
-		spawntime = 10
+		spawntime = 15
 
 func _on_timer_timeout() -> void:
 	for n in %Spawnpoint.get_children():

@@ -52,7 +52,7 @@ script = ExtResource("4_lgr22")
 [node name="Player" type="Node" parent="." unique_id=324535642]
 unique_name_in_owner = true
 script = ExtResource("4_cm0pq")
-metadata/Money = 1.0
+metadata/Money = 20.0
 
 [node name="TimeElipsed" type="Timer" parent="Player" unique_id=1916220105]
 wait_time = 0.05
