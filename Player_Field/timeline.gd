@@ -38,6 +38,7 @@ func spawn_event(CID):
 	new_event.position = %Spawnpoint.position
 	%Spawnpoint.add_child(new_event)
 	if grace:
+		print(CID)
 		new_event.changeGrace()
 	
 func acivateGrace():

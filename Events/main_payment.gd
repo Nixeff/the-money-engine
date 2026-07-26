@@ -5,7 +5,7 @@ var payment = 10
 func _ready() -> void:
 	time = 20
 	remainingTime = time
-	speed = distance/time
+	speed = distance/10
 	interact = get_parent().get_parent().get_node("%Player")
 	payment = payment*interact.mainPayment
 	get_node("AmountToPay").text = str(payment)
