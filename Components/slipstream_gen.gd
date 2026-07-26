@@ -21,7 +21,6 @@ func _process(delta: float) -> void:
 	Hitbox = get_node("CollisionShape2D")
 
 func check(sender = {}):
-	print("hi")
 	effect(0)
 	return {"MoneyGainModifier":0}
 	

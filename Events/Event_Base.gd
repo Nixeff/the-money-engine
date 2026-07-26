@@ -18,7 +18,7 @@ func _process(delta: float) -> void:
 		queue_free()
 
 func effect():
-	print("something")
+	pass
 
 func takeTime():
 	remainingTime -= 1

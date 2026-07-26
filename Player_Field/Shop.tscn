@@ -113,6 +113,15 @@ offset_right = 610.0
 offset_bottom = 355.0
 label_settings = ExtResource("5_l8pmo")
 
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1879162602]
+offset_left = 168.0
+offset_top = 176.0
+offset_right = 176.0
+offset_bottom = 408.0
+value = 100.0
+fill_mode = 3
+show_percentage = false
+
 [connection signal="pressed" from="Slot1/PurchaseButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Slot2/PurchaseButton" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="Slot3/PurchaseButton" to="." method="_on_button_3_pressed"]

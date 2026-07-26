@@ -7,10 +7,10 @@ func _ready() -> void:
 	remainingTime = time
 	speed = distance/10
 	interact = get_parent().get_parent().get_node("%Player")
-	payment = payment*interact.mainPayment
+	payment = ceil(payment*interact.mainPayment)
 	get_node("AmountToPay").text = str(payment)
 
 func effect():
 	super()
-	interact.takeMoney(floor(payment))
-	interact.mainPayment = interact.mainPayment*2
+	interact.takeMoney(payment)
+	interact.mainPayment = interact.mainPayment*1.75

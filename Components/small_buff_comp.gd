@@ -12,7 +12,6 @@ func _process(delta: float) -> void:
 	Hitbox = get_node("CollisionShape2D")
 
 func check(sender = {}):
-	print("hi")
 	if(sender.Cooldown>0):
 		return({"MoneyGainModifier":1})
 	else:

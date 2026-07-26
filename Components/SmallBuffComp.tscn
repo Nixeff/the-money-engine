@@ -12,6 +12,7 @@ script = ExtResource("1_3mjby")
 metadata/Cooldown = 0.0
 metadata/Title = "Small Buff"
 metadata/Desc = "Allows suronding components to produce 1 extra coin"
+metadata/Cost = 100.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
 position = Vector2(32, 32)

@@ -23,5 +23,3 @@ offset_top = 16.0
 offset_right = 168.0
 offset_bottom = 48.0
 label_settings = ExtResource("3_146qr")
-
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

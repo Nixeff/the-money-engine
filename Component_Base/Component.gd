@@ -55,7 +55,7 @@ func _enter_tree() -> void:
 			break
 
 func setUpShape():
-	print("Placeholder")
+	pass
 	
 func showProduceNotification():
 	add_child(produceNotification.instantiate())
@@ -173,6 +173,8 @@ func place(toX, toY, initialPlace = false, returnToOrigin = false):
 	elif initialPlace && !returnToOrigin:
 		return false
 	elif returnToOrigin:
+		amount = get_meta("Cost",0)
+		player.addMoney(amount)
 		queue_free()
 		return false
 

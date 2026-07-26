@@ -7,12 +7,14 @@ var FILE_PATH = "res://Json/Component_stats.json"
 var Shopitems
 var Common = []
 var Rare = []
+var Progressbar
 
 func _ready() -> void:
 	JsonOpener()
 	player = get_node("%Player")	
 	Components = get_node("%Components")
 	ShopSlots = {"1": get_node("Slot1"),"2":get_node("Slot2"),"3":get_node("Slot3")}
+	Progressbar = get_node("ProgressBar")
 	for item in Shopitems:
 		if item["Rarity"] == "Rare":
 			Rare.append(item)
@@ -21,10 +23,15 @@ func _ready() -> void:
 	
 	setUpShops(roleRarity(),roleRarity(),roleRarity())
 
+func _process(delta: float) -> void:
+	if Progressbar.value > 0:
+		Progressbar.value -= 10*delta
+
 func setUpShops(item1,item2,item3): ## example of Item = {"Name":"Small","Cost":5,"Shape":[Vector2(0,1)]}
 	ShopSlots["1"].setUpShop(item1["Name"],item1["Cost"],item1["Shape"])
 	ShopSlots["2"].setUpShop(item2["Name"],item2["Cost"],item2["Shape"])
 	ShopSlots["3"].setUpShop(item3["Name"],item3["Cost"],item3["Shape"])
+	Progressbar.value = 100
 
 func roleRarity():
 	var Rarity = randi_range(1,10)

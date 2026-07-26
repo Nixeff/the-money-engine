@@ -13,3 +13,7 @@ func _on_component_timer_timeout() -> void:
 			currentFrame+=1
 		Background.set_frame(currentFrame)
 		timeRemaining = timeBetweenUpdates
+
+
+func _on_audio_stream_player_2d_finished() -> void:
+	get_node("AudioStreamPlayer2D").play()

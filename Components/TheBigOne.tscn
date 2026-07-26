@@ -12,6 +12,7 @@ script = ExtResource("1_yh582")
 metadata/Cooldown = 0.0
 metadata/Title = "TheBigOne"
 metadata/Desc = "Produces 0.5 coins when ANY cooldown component produces"
+metadata/Cost = 200.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1303654875]
 position = Vector2(64, 64)

@@ -31,4 +31,4 @@ func effect(modifier):
 		gearSpeed += 1	
 	if(Active):
 		player.addMoney(0.5)
-	showProduceNotification()
+		showProduceNotification()
