@@ -1,7 +1,7 @@
 extends "res://Events/event_base.gd"
 
 func _ready() -> void:
-	time = 10
+	time = 20
 	remainingTime = time
 	speed = distance/time
 

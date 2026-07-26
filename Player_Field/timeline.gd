@@ -1,6 +1,6 @@
 extends Node2D
 
-var gracetime = 5
+var gracetime = 10
 var spawntime = 15
 var curentEvent
 var grace = true
@@ -11,7 +11,7 @@ var shop
 
 func _ready() -> void:
 	shop = get_node("%Shop")
-	spawn_event(randi_range(1,events.size()))
+	get_node("Label").text = "Half Time"
 
 func stopTimer():
 	timer.stop()
