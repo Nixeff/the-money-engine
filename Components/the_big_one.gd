@@ -16,8 +16,8 @@ func setUpShape():
 func _process(delta: float) -> void:
 	super(delta)
 	if(gearSpeed > 0):
-		var rotation = gearSpeed*delta
-		gear.rotate(rotation)
+		var rot = gearSpeed*delta
+		gear.rotate(rot)
 		gearSpeed -= 0.05
 	
 	Hitbox = get_node("CollisionShape2D")

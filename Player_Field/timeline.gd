@@ -17,7 +17,6 @@ func stopTimer():
 	timer.stop()
 
 func _process(delta: float) -> void:
-	get_node("Label").changeText(gracetime)
 	if gracetime <= 0:
 		acivateGrace()
 	if spawntime <= 0:
@@ -26,7 +25,6 @@ func _process(delta: float) -> void:
 
 func _on_timer_timeout() -> void:
 	for n in %Spawnpoint.get_children():
-		print("hi")
 		n.takeTime()
 	gracetime -= 1
 	spawntime -= 1
@@ -39,19 +37,19 @@ func spawn_event(CID):
 		new_event = CID.instantiate()
 	new_event.position = %Spawnpoint.position
 	%Spawnpoint.add_child(new_event)
-	print(grace)
 	if grace:
 		new_event.changeGrace()
 	
 func acivateGrace():
-	
 	if grace:
+		get_node("Label").text = "Normal Time"
 		grace = false
 		gracetime = 20
 		get_parent().get_node("%ComponentTimer").wait_time = 0.05
 		timer.wait_time = 1
 		spawn_event(mainEvent)
 	else:
+		get_node("Label").text = "Half Time"
 		grace = true
 		gracetime = 10
 		timer.wait_time = 2
