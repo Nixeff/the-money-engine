@@ -10,7 +10,7 @@ var shop
 
 func _ready() -> void:
 	shop = get_node("%Shop")
-	spawn_event(4)
+	spawn_event(2)
 	
 
 func _process(delta: float) -> void:
