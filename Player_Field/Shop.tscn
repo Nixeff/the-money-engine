@@ -3,12 +3,8 @@
 [ext_resource type="Script" uid="uid://daxfsshwhbcsf" path="res://Player_Field/shop.gd" id="1_iqmp8"]
 [ext_resource type="Script" uid="uid://c3yayyxqd04qj" path="res://ShopArea.gd" id="2_3ibhi"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="3_258ac"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_c2ibq"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_j4qnp"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_fpfj3"]
+[ext_resource type="FontFile" uid="uid://c7v30q6etmiaa" path="res://NixFontSherif.ttf" id="4_ful52"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="5_l8pmo"]
 
 [node name="Shop" type="Node2D" unique_id=479038850]
 script = ExtResource("1_iqmp8")
@@ -29,19 +25,23 @@ offset_left = 190.0
 offset_top = 355.0
 offset_right = 270.0
 offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("4_ful52")
+theme_override_font_sizes/font_size = 28
 text = "Purchase"
 
 [node name="Cost" type="Label" parent="Slot1" unique_id=1247902845]
 offset_left = 190.0
-offset_top = 385.0
+offset_top = 380.0
 offset_right = 270.0
-offset_bottom = 425.0
+offset_bottom = 420.0
+label_settings = ExtResource("5_l8pmo")
 
 [node name="Name" type="Label" parent="Slot1" unique_id=188618356]
 offset_left = 190.0
 offset_top = 315.0
 offset_right = 270.0
 offset_bottom = 355.0
+label_settings = ExtResource("5_l8pmo")
 
 [node name="Slot2" type="Node2D" parent="." unique_id=977442060]
 script = ExtResource("2_3ibhi")
@@ -59,20 +59,24 @@ offset_left = 360.0
 offset_top = 355.0
 offset_right = 440.0
 offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("4_ful52")
+theme_override_font_sizes/font_size = 28
 text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
 [node name="Cost" type="Label" parent="Slot2" unique_id=1162535817]
 offset_left = 360.0
-offset_top = 385.0
+offset_top = 380.0
 offset_right = 440.0
-offset_bottom = 424.0
+offset_bottom = 419.0
+label_settings = ExtResource("5_l8pmo")
 
 [node name="Name" type="Label" parent="Slot2" unique_id=1095316868]
 offset_left = 360.0
 offset_top = 315.0
 offset_right = 440.0
 offset_bottom = 355.0
+label_settings = ExtResource("5_l8pmo")
 
 [node name="Slot3" type="Node2D" parent="." unique_id=1318635752]
 script = ExtResource("2_3ibhi")
@@ -90,20 +94,24 @@ offset_left = 530.0
 offset_top = 355.0
 offset_right = 610.0
 offset_bottom = 386.0
+theme_override_fonts/font = ExtResource("4_ful52")
+theme_override_font_sizes/font_size = 28
 text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
 [node name="Cost" type="Label" parent="Slot3" unique_id=1828131393]
 offset_left = 530.0
-offset_top = 385.0
+offset_top = 380.0
 offset_right = 610.0
-offset_bottom = 425.0
+offset_bottom = 420.0
+label_settings = ExtResource("5_l8pmo")
 
 [node name="Name" type="Label" parent="Slot3" unique_id=2120378635]
 offset_left = 530.0
 offset_top = 315.0
 offset_right = 610.0
 offset_bottom = 355.0
+label_settings = ExtResource("5_l8pmo")
 
 [connection signal="pressed" from="Slot1/PurchaseButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Slot2/PurchaseButton" to="." method="_on_button_2_pressed"]

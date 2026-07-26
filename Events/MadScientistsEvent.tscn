@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dodreameckjwo" path="res://Events/mad_scientists_event.gd" id="1_ktcol"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_qw6os"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_munmw"]
 
 [node name="mad_scientists_event" type="Area2D" unique_id=29709141]
 script = ExtResource("1_ktcol")
@@ -24,5 +25,6 @@ offset_left = 72.0
 offset_top = 16.0
 offset_right = 168.0
 offset_bottom = 48.0
+label_settings = ExtResource("3_munmw")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

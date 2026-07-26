@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dngpgqm5yeycg" path="res://Events/IRS_event.gd" id="1_nblpo"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_cwu2v"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_146qr"]
 
 [node name="take_money_Event" type="Area2D" unique_id=1065284898]
 script = ExtResource("1_nblpo")
@@ -24,5 +25,6 @@ offset_left = 72.0
 offset_top = 16.0
 offset_right = 168.0
 offset_bottom = 48.0
+label_settings = ExtResource("3_146qr")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

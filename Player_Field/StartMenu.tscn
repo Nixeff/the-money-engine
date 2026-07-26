@@ -1,9 +1,7 @@
 [gd_scene format=3 uid="uid://cl5ok7gehou5l"]
 
 [ext_resource type="Script" uid="uid://dfc6054xrdqx2" path="res://Player_Field/start_menu.gd" id="1_wtsm8"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_wtsm8"]
-font_size = 64
+[ext_resource type="FontFile" uid="uid://c7v30q6etmiaa" path="res://NixFontSherif.ttf" id="2_0jte3"]
 
 [node name="StartMenu" type="Node2D" unique_id=1365220854]
 script = ExtResource("1_wtsm8")
@@ -17,18 +15,21 @@ color = Color(0.40365443, 0.21736532, 0.20169127, 1)
 
 [node name="Label" type="Label" parent="." unique_id=1266551542]
 modulate = Color(0, 0, 0, 1)
-offset_left = -282.0
-offset_top = -211.0
-offset_right = 282.0
-offset_bottom = -123.0
+offset_left = -380.0
+offset_top = -243.0
+offset_right = 380.0
+offset_bottom = -125.0
+theme_override_fonts/font = ExtResource("2_0jte3")
+theme_override_font_sizes/font_size = 128
 text = "The Money Engine"
-label_settings = SubResource("LabelSettings_wtsm8")
 
 [node name="Button" type="Button" parent="." unique_id=961927298]
-offset_left = -24.0
+offset_left = -27.0
 offset_top = 40.0
-offset_right = 22.0
-offset_bottom = 71.0
+offset_right = 27.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("2_0jte3")
+theme_override_font_sizes/font_size = 28
 text = "Start"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1595416642]

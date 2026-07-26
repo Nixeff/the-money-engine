@@ -10,7 +10,7 @@ var shop
 
 func _ready() -> void:
 	shop = get_node("%Shop")
-	spawn_event(randi_range(1,events.size()))
+	spawn_event(2)
 	
 
 func _process(delta: float) -> void:
