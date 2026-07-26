@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://v06i7clttdv1"
+path="res://.godot/imported/Moneyengine main theme.mp3-f7e76d92c93e2a359c51ccaa9f68c149.mp3str"
+
+[deps]
+
+source_file="res://Moneyengine main theme.mp3"
+dest_files=["res://.godot/imported/Moneyengine main theme.mp3-f7e76d92c93e2a359c51ccaa9f68c149.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

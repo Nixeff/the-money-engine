@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://db8webohthdo1" path="res://Tooltip.tscn" id="7_trn2v"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="10_20pc6"]
 [ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="11_c2ibq"]
+[ext_resource type="AudioStream" uid="uid://i5qcg1le372i" path="res://Component_Base/Moneyengine main theme.mp3" id="15_j4qnp"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
 script = ExtResource("1_c6i3y")
@@ -97,6 +98,12 @@ wait_time = 0.1
 unique_name_in_owner = true
 position = Vector2(571, 224)
 scale = Vector2(0.75, 0.75)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=433319721]
+stream = ExtResource("15_j4qnp")
+autoplay = true
+stream_paused = true
+parameters/looping = true
 
 [connection signal="timeout" from="Player/TimeElipsed" to="Player" method="_on_time_elipsed_timeout"]
 [connection signal="ready" from="ComponentTimer" to="Components" method="_on_component_timer_ready"]
