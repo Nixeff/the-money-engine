@@ -153,7 +153,7 @@ func place(toX, toY, initialPlace = false, returnToOrigin = false):
 			canPlace = false
 			break
 		else:
-			break
+			pass
 	
 	if canPlace:
 		currentMainCell = Vector2i(toX,toY)
