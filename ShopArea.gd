@@ -24,7 +24,6 @@ func renderItem():
 		displayLocation.set_cell(0, Vector2(cell[0],cell[1]), 0, Vector2i(0,0), 0)
 
 func clearDisplay():
-	print("soonTM")
 	displayLocation.clear()
 	visible = false
 
