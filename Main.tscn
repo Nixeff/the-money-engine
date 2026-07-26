@@ -33,7 +33,7 @@ position = Vector2(722, 17)
 
 [node name="EventBord" parent="." unique_id=1417091810 instance=ExtResource("3_wkp8b")]
 unique_name_in_owner = true
-position = Vector2(1000, 140)
+position = Vector2(550, 140)
 
 [node name="Timeline" parent="." unique_id=484185324 instance=ExtResource("3_3dxm6")]
 position = Vector2(0, -115.43)
