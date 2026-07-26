@@ -8,7 +8,7 @@ func _ready() -> void:
 
 func effect():
 	super()
-	interact.takeMoney(5)
+	interact.takeMoney(floor(interact.getMoney()/3))
 
 func _on_timer_timeout() -> void:
 	time -= 1

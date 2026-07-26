@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://Player_Field/money.gd" id="2_gxipm"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="3_twqk8"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_ynvck"]
+
 [node name="Timeline" type="Node2D" unique_id=484185324]
 script = ExtResource("1_g5xg4")
 
@@ -16,6 +18,7 @@ tile_set = ExtResource("3_twqk8")
 [node name="Label" type="Label" parent="." unique_id=1173933225]
 offset_right = 40.0
 offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_ynvck")
 script = ExtResource("2_gxipm")
 
 [node name="Timer" type="Timer" parent="." unique_id=349293574]

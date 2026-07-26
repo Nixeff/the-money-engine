@@ -4,6 +4,12 @@
 [ext_resource type="Script" uid="uid://c3yayyxqd04qj" path="res://ShopArea.gd" id="2_3ibhi"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="3_258ac"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_c2ibq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_j4qnp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_fpfj3"]
+
 [node name="Shop" type="Node2D" unique_id=479038850]
 script = ExtResource("1_iqmp8")
 

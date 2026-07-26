@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://dxyhm3os2dl5" path="res://Player_Field/money.gd" id="5_fos0i"]
 [ext_resource type="PackedScene" uid="uid://db8webohthdo1" path="res://Tooltip.tscn" id="7_trn2v"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="10_20pc6"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="11_c2ibq"]
 
 [node name="Node2D" type="Node2D" unique_id=1031254292]
 script = ExtResource("1_c6i3y")
@@ -50,7 +51,7 @@ script = ExtResource("4_lgr22")
 [node name="Player" type="Node" parent="." unique_id=324535642]
 unique_name_in_owner = true
 script = ExtResource("4_cm0pq")
-metadata/Money = 0.0
+metadata/Money = 100.0
 
 [node name="UI" type="Control" parent="." unique_id=1858119954]
 top_level = true
@@ -72,9 +73,10 @@ tile_set = ExtResource("10_20pc6")
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = -80.0
-offset_top = -106.0
+offset_top = -113.0
 offset_right = -21.0
-offset_bottom = -63.0
+offset_bottom = -68.0
+label_settings = ExtResource("11_c2ibq")
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("5_fos0i")

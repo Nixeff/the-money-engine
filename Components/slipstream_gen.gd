@@ -27,6 +27,8 @@ func check(sender = {}):
 	return {"MoneyGainModifier":0}
 	
 func effect(modifier):
+	amount = 1
 	if gearSpeed < gearMaxSpeed && Active:
 		gearSpeed += 2	
 	player.addMoney(1)
+	showProduceNotification()
