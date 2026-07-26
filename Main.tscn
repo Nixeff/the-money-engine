@@ -56,6 +56,7 @@ metadata/Money = 1.0
 
 [node name="TimeElipsed" type="Timer" parent="Player" unique_id=1916220105]
 wait_time = 0.05
+autostart = true
 
 [node name="UI" type="Control" parent="." unique_id=1858119954]
 top_level = true
