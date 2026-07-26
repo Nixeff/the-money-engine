@@ -1,5 +1,4 @@
 extends "res://Component_Base/Component.gd"
-var player
 var background
 var fireAnimation = [Vector2i(3,2),Vector2i(3,3),Vector2i(3,4),Vector2i(3,5)]
 var random = RandomNumberGenerator.new()

@@ -1,7 +1,4 @@
 extends Node
-
-
-
 var components = get_children() 
 var timer
 var preComponents = {"TheBigOne":preload("res://Components/TheBigOne.tscn"),"SlipstreamGen":preload("res://Components/SlipstreamGen.tscn"),"Small": preload("res://Components/SmallMoneyGen.tscn"), "Medium": preload("res://Components/MedMoneyGen.tscn"), "Large": preload("res://Components/SquareGen.tscn"),"SmallBuff": preload("res://Components/SmallBuffComp.tscn")}

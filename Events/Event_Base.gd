@@ -1,6 +1,7 @@
 extends Node2D
 
 var time
+var remainingTime = 0
 var interact
 var speed
 var grace = false
@@ -12,28 +13,31 @@ var distance = 1150
 func _process(delta: float) -> void:
 	var direction = Vector2.LEFT
 	position += direction * speed * delta
-	if time <= 0:
+	if remainingTime <= 0:
 		effect()
 		queue_free()
 
 func effect():
 	print("something")
+
+func takeTime():
+	remainingTime -= 1
+	updateTimeText()
+	distance -= speed
 	
 func changeTime(newTime):
 	time += newTime
 	speed = distance/time
 
 func updateTimeText():
-	timeText.text = str(time)
+	timeText.text = str(remainingTime)
 
-func changeGrace():
+func changeGrace():#
+	
 	if grace:
 		grace = false
-		componentTimer.wait_time = 0.05
-		if time > 0:
-			changeTime(-(time/2))
+		speed = speed *2
 	else:
 		grace = true 
-		componentTimer.wait_time = 0.1
-		if time > 0:
-			changeTime(time)
+		speed = speed/2
+	

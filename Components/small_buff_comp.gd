@@ -1,5 +1,4 @@
 extends "res://Component_Base/Component.gd"
-var player
 
 func _enter_tree() -> void:
 	super()

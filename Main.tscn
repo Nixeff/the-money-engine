@@ -51,7 +51,10 @@ script = ExtResource("4_lgr22")
 [node name="Player" type="Node" parent="." unique_id=324535642]
 unique_name_in_owner = true
 script = ExtResource("4_cm0pq")
-metadata/Money = 100.0
+metadata/Money = 1.0
+
+[node name="TimeElipsed" type="Timer" parent="Player" unique_id=1916220105]
+wait_time = 0.05
 
 [node name="UI" type="Control" parent="." unique_id=1858119954]
 top_level = true
@@ -88,13 +91,14 @@ layout_mode = 1
 
 [node name="ComponentTimer" type="Timer" parent="." unique_id=451657961]
 unique_name_in_owner = true
-wait_time = 0.05
+wait_time = 0.1
 
 [node name="Shop" parent="." unique_id=479038850 instance=ExtResource("4_trn2v")]
 unique_name_in_owner = true
 position = Vector2(571, 224)
 scale = Vector2(0.75, 0.75)
 
+[connection signal="timeout" from="Player/TimeElipsed" to="Player" method="_on_time_elipsed_timeout"]
 [connection signal="ready" from="ComponentTimer" to="Components" method="_on_component_timer_ready"]
 [connection signal="timeout" from="ComponentTimer" to="." method="_on_component_timer_timeout"]
 [connection signal="timeout" from="ComponentTimer" to="Components" method="_on_component_timer_timeout"]

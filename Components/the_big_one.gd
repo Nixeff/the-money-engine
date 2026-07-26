@@ -1,5 +1,4 @@
 extends "res://Component_Base/Component.gd"
-var player
 var gear
 var gearSpeed = 0
 var gearMaxSpeed = 50

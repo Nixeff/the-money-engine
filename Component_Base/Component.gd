@@ -22,12 +22,14 @@ var pickedUp = false
 var currentMainCell
 var produceNotification
 var amount = 0
+var player
 
 func _enter_tree() -> void:
 	toolTip = get_parent().get_parent().get_node("%Tooltip")
 	BP = get_parent().get_parent().get_node("%Backpack")
 	Inv = get_parent().get_parent().get_node("%Inventory")
 	EV = get_parent().get_parent().get_node("%EventBord")
+	player = get_parent().get_parent().get_node("%Player")
 	produceNotification = preload("res://ProduceNotification.tscn")
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
@@ -57,6 +59,7 @@ func setUpShape():
 	
 func showProduceNotification():
 	add_child(produceNotification.instantiate())
+	player.addToTotalMoneyEarned(amount)
 
 func getAmount():
 	return amount
