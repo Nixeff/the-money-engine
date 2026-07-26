@@ -5,6 +5,7 @@ var item
 var visual
 var displayLocation
 var displayCost
+var displayName
 
 func setUpShop(itemIn,costIn,visualIn):
 	cost = costIn
@@ -12,8 +13,10 @@ func setUpShop(itemIn,costIn,visualIn):
 	visual = visualIn
 	displayLocation = get_child(0)
 	displayCost = get_child(2)
+	displayName = get_child(3)
 	renderItem()
 	displayCost.text = str(cost)
+	displayName.text = itemIn 
 	visible = true
 
 func renderItem():
@@ -22,6 +25,7 @@ func renderItem():
 
 func clearDisplay():
 	print("soonTM")
+	displayLocation.clear()
 	visible = false
 
 func getCost():

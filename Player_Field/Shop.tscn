@@ -12,75 +12,92 @@ script = ExtResource("2_3ibhi")
 metadata/Cost = 0.0
 
 [node name="DisplayLocation" type="TileMap" parent="Slot1" unique_id=1582879128]
-position = Vector2(128, 128)
+position = Vector2(180, 120)
 scale = Vector2(2, 2)
 tile_set = ExtResource("3_258ac")
 format = 2
 
 [node name="PurchaseButton" type="Button" parent="Slot1" unique_id=968191997]
 anchors_preset = -1
-offset_left = 184.0
-offset_top = 376.0
-offset_right = 264.0
-offset_bottom = 407.0
+offset_left = 190.0
+offset_top = 355.0
+offset_right = 270.0
+offset_bottom = 386.0
 text = "Purchase"
-metadata/_edit_use_anchors_ = true
 
 [node name="Cost" type="Label" parent="Slot1" unique_id=1247902845]
-offset_left = 184.0
-offset_top = 408.0
-offset_right = 264.0
-offset_bottom = 448.0
+offset_left = 190.0
+offset_top = 385.0
+offset_right = 270.0
+offset_bottom = 425.0
+
+[node name="Name" type="Label" parent="Slot1" unique_id=188618356]
+offset_left = 190.0
+offset_top = 315.0
+offset_right = 270.0
+offset_bottom = 355.0
 
 [node name="Slot2" type="Node2D" parent="." unique_id=977442060]
 script = ExtResource("2_3ibhi")
 metadata/Cost = 0.0
 
 [node name="DisplayLocation" type="TileMap" parent="Slot2" unique_id=2144446763]
-position = Vector2(320, 128)
+position = Vector2(350, 120)
 scale = Vector2(2, 2)
 tile_set = ExtResource("3_258ac")
 format = 2
 
 [node name="PurchaseButton" type="Button" parent="Slot2" unique_id=401047354]
 anchors_preset = -1
-offset_left = 376.0
-offset_top = 376.0
-offset_right = 456.0
-offset_bottom = 407.0
+offset_left = 360.0
+offset_top = 355.0
+offset_right = 440.0
+offset_bottom = 386.0
 text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
 [node name="Cost" type="Label" parent="Slot2" unique_id=1162535817]
-offset_left = 376.0
-offset_top = 409.0
-offset_right = 456.0
-offset_bottom = 448.0
+offset_left = 360.0
+offset_top = 385.0
+offset_right = 440.0
+offset_bottom = 424.0
+
+[node name="Name" type="Label" parent="Slot2" unique_id=1095316868]
+offset_left = 360.0
+offset_top = 315.0
+offset_right = 440.0
+offset_bottom = 355.0
 
 [node name="Slot3" type="Node2D" parent="." unique_id=1318635752]
 script = ExtResource("2_3ibhi")
 metadata/Cost = 0.0
 
 [node name="DisplayLocation" type="TileMap" parent="Slot3" unique_id=1856760740]
-position = Vector2(512, 128)
+position = Vector2(520, 120)
 scale = Vector2(2, 2)
 tile_set = ExtResource("3_258ac")
 format = 2
 
 [node name="PurchaseButton" type="Button" parent="Slot3" unique_id=592070859]
 anchors_preset = -1
-offset_left = 568.0
-offset_top = 376.0
-offset_right = 648.0
-offset_bottom = 407.0
+offset_left = 530.0
+offset_top = 355.0
+offset_right = 610.0
+offset_bottom = 386.0
 text = "Purchase"
 metadata/_edit_use_anchors_ = true
 
 [node name="Cost" type="Label" parent="Slot3" unique_id=1828131393]
-offset_left = 568.0
-offset_top = 408.0
-offset_right = 648.0
-offset_bottom = 448.0
+offset_left = 530.0
+offset_top = 385.0
+offset_right = 610.0
+offset_bottom = 425.0
+
+[node name="Name" type="Label" parent="Slot3" unique_id=2120378635]
+offset_left = 530.0
+offset_top = 315.0
+offset_right = 610.0
+offset_bottom = 355.0
 
 [connection signal="pressed" from="Slot1/PurchaseButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Slot2/PurchaseButton" to="." method="_on_button_2_pressed"]
