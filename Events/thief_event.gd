@@ -4,7 +4,7 @@ var components
 var invComponents = []
 
 func _ready() -> void:
-	time = 30
+	time = 15
 	remainingTime = time
 	speed = distance/time
 
