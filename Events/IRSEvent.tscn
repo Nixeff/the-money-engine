@@ -7,9 +7,6 @@
 [node name="take_money_Event" type="Area2D" unique_id=1065284898]
 script = ExtResource("1_nblpo")
 
-[node name="Timer" type="Timer" parent="." unique_id=1854402700]
-autostart = true
-
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1386922211]
 scale = Vector2(2, 2)
 tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 14, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0, 15, 0, 1, 0, 0, 0)

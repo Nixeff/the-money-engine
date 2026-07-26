@@ -5,6 +5,7 @@ var invComponents = []
 
 func _ready() -> void:
 	time = 30
+	remainingTime = time
 	speed = distance/time
 
 func getRandInvComp():
@@ -21,8 +22,3 @@ func effect():
 	getRandInvComp()
 	if interact != null:
 		interact.delete()
-
-func _on_timer_timeout() -> void:
-	time -= 1
-	updateTimeText()
-	distance -= speed

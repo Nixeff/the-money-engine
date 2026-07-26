@@ -59,16 +59,16 @@ func toggelShowShop():
 		setUpShops(roleRarity(),roleRarity(),roleRarity())
 
 func _on_button_pressed() -> void:
-	Components.createComponent(ShopSlots["1"].getItem())
-	player.takeMoney(ShopSlots["1"].getCost())
-	ShopSlots["1"].clearDisplay()
+	if(player.payMoney(ShopSlots["1"].getCost())):
+		Components.createComponent(ShopSlots["1"].getItem())
+		ShopSlots["1"].clearDisplay()
 
 func _on_button_2_pressed() -> void:
-	Components.createComponent(ShopSlots["2"].getItem())
-	player.takeMoney(ShopSlots["2"].getCost())
-	ShopSlots["2"].clearDisplay()
+	if player.payMoney(ShopSlots["2"].getCost()):
+		Components.createComponent(ShopSlots["2"].getItem())
+		ShopSlots["2"].clearDisplay()
 
 func _on_button_3_pressed() -> void:
-	Components.createComponent(ShopSlots["3"].getItem())
-	player.takeMoney(ShopSlots["3"].getCost())
-	ShopSlots["3"].clearDisplay()
+	if player.payMoney(ShopSlots["3"].getCost()):
+		Components.createComponent(ShopSlots["3"].getItem())
+		ShopSlots["3"].clearDisplay()
