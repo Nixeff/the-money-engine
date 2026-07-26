@@ -6,32 +6,32 @@
 
 [node name="MafiaPopup" type="Popup" unique_id=421526490]
 oversampling_override = 1.0
-position = Vector2i(1000, 100)
-size = Vector2i(256, 128)
+position = Vector2i(525, 50)
+size = Vector2i(320, 192)
 visible = true
 script = ExtResource("1_0ng6n")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=885710916]
 scale = Vector2(2, 2)
-tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAEAAAAPAAwAAAADAAAAAAAOAA0AAAABAAEAAAAOAA8AAAACAAEAAAAOAA8AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAADAAEAAAAPAA0AAAA=")
+tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAEAAAANAA8AAAADAAAAAAAOAA4AAAABAAEAAAAPAA4AAAACAAEAAAAPAA4AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAADAAEAAAAPAA4AAAABAAIAAAAOAA8AAAACAAIAAAAOAA8AAAADAAIAAAAOAA8AAAAAAAIAAAAPAAwAAAAEAAAAAAAOAA0AAAAEAAEAAAANAA4AAAAEAAIAAAAPAA0AAAA=")
 tile_set = ExtResource("2_mm73x")
 
 [node name="TextLabel" type="Label" parent="." unique_id=179688344]
-custom_maximum_size = Vector2(220, 100)
+custom_maximum_size = Vector2(285, 180)
 offset_left = 18.0
 offset_top = 11.0
 offset_right = 238.0
-offset_bottom = 69.0
+offset_bottom = 146.0
 text = "The Godfather demands a
-component or we will
-stop your income for a time."
+component or we will stop
+your income for a time."
 label_settings = ExtResource("3_mm73x")
 
 [node name="TimeLabel" type="Label" parent="." unique_id=245432469]
-offset_left = 120.0
-offset_top = 88.0
-offset_right = 130.0
-offset_bottom = 111.0
+offset_left = 155.0
+offset_top = 150.0
+offset_right = 165.0
+offset_bottom = 180.0
 text = "5"
 label_settings = ExtResource("3_mm73x")
 

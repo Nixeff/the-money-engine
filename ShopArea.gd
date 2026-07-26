@@ -20,11 +20,11 @@ func setUpShop(itemIn,costIn,visualIn):
 	visible = true
 
 func renderItem():
+	displayLocation.clear()
 	for cell in visual:
 		displayLocation.set_cell(0, Vector2(cell[0],cell[1]), 0, Vector2i(0,0), 0)
 
 func clearDisplay():
-	displayLocation.clear()
 	visible = false
 
 func getCost():

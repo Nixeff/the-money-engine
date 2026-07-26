@@ -2,43 +2,46 @@
 
 [ext_resource type="Script" uid="uid://d3ppmvia70xap" path="res://Events/Popup_event_window/mad_scientists_popup.gd" id="1_ochak"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_ochak"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_ochak"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_x3scd"]
+[ext_resource type="FontFile" uid="uid://c7v30q6etmiaa" path="res://NixFontSherif.ttf" id="4_yc6pp"]
 
 [node name="MadScientistsPopup" type="Popup" unique_id=905496916]
 oversampling_override = 1.0
 initial_position = 2
-size = Vector2i(256, 256)
+size = Vector2i(320, 256)
 visible = true
 script = ExtResource("1_ochak")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1578917229]
 scale = Vector2(2, 2)
-tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAEAAAANAA8AAAADAAAAAAAOAA0AAAABAAEAAAAPAA4AAAACAAEAAAAPAA4AAAADAAEAAAANAA4AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAAAAAIAAAANAA8AAAADAAMAAAAPAA0AAAABAAMAAAAOAA8AAAACAAMAAAAOAA8AAAABAAIAAAAPAA4AAAACAAIAAAAPAA4AAAADAAIAAAANAA4AAAAAAAMAAAAPAAwAAAA=")
+tile_map_data = PackedByteArray("AAAAAAAAAAANAA0AAAAAAAEAAAANAA8AAAADAAAAAAAOAA4AAAABAAEAAAAPAA4AAAACAAEAAAAPAA4AAAACAAAAAAAOAA4AAAABAAAAAAAOAA4AAAAAAAIAAAANAA8AAAADAAMAAAAOAA8AAAABAAMAAAAOAA8AAAACAAMAAAAOAA8AAAABAAIAAAAPAA4AAAACAAIAAAAPAA4AAAAAAAMAAAAPAAwAAAAEAAMAAAAPAA0AAAADAAIAAAAPAA4AAAADAAEAAAAPAA4AAAAEAAAAAAAOAA0AAAAEAAEAAAANAA4AAAAEAAIAAAANAA4AAAA=")
 tile_set = ExtResource("2_ochak")
 
 [node name="TextLabel" type="Label" parent="." unique_id=1564411059]
-custom_maximum_size = Vector2(220, 150)
-offset_left = 19.0
-offset_top = 27.0
-offset_right = 234.0
-offset_bottom = 127.0
+custom_maximum_size = Vector2(280, 150)
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 300.0
+offset_bottom = 150.0
 text = "Press button for free candy"
-label_settings = SubResource("LabelSettings_ochak")
+label_settings = ExtResource("3_x3scd")
 autowrap_mode = 2
 
 [node name="TimeLabel" type="Label" parent="." unique_id=1953792786]
-offset_left = 126.0
+offset_left = 155.0
 offset_top = 220.0
-offset_right = 137.0
+offset_right = 166.0
 offset_bottom = 243.0
 text = "5"
+label_settings = ExtResource("3_x3scd")
 
 [node name="Button" type="Button" parent="." unique_id=100971811]
-offset_left = 54.0
+offset_left = 80.0
 offset_top = 154.0
-offset_right = 208.0
+offset_right = 234.0
 offset_bottom = 213.0
+theme_override_fonts/font = ExtResource("4_yc6pp")
+theme_override_font_sizes/font_size = 32
 text = "Take"
 
 [node name="Timer" type="Timer" parent="." unique_id=1780036835]
