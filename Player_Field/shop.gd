@@ -27,9 +27,8 @@ func setUpShops(item1,item2,item3): ## example of Item = {"Name":"Small","Cost":
 	ShopSlots["3"].setUpShop(item3["Name"],item3["Cost"],item3["Shape"])
 
 func roleRarity():
-	var Rarity = randi_range(0,10)
+	var Rarity = randi_range(1,10)
 	var item
-	print(Rarity)
 	if Rarity >= 8:
 		item = Rare[randi_range(0,2)]
 	else:
