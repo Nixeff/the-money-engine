@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://g27mtwisd13r" path="res://tooltip.gd" id="1_vuimh"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_oxk3u"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_4qb8e"]
 
 [node name="Tooltip" type="Control" unique_id=318492739]
 layout_mode = 3
@@ -24,6 +25,7 @@ offset_left = 8.0
 offset_top = 8.0
 offset_right = 184.0
 offset_bottom = 48.0
+label_settings = ExtResource("3_4qb8e")
 
 [node name="Description" type="Label" parent="." unique_id=1754586492]
 unique_name_in_owner = true
@@ -32,4 +34,5 @@ offset_left = 8.0
 offset_top = 56.0
 offset_right = 184.0
 offset_bottom = 248.0
+label_settings = ExtResource("3_4qb8e")
 autowrap_mode = 3

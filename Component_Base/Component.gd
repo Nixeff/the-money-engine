@@ -20,12 +20,15 @@ var toolTip
 var placed = false
 var pickedUp = false
 var currentMainCell
+var produceNotification
+var amount = 0
 
 func _enter_tree() -> void:
 	toolTip = get_parent().get_parent().get_node("%Tooltip")
 	BP = get_parent().get_parent().get_node("%Backpack")
 	Inv = get_parent().get_parent().get_node("%Inventory")
 	EV = get_parent().get_parent().get_node("%EventBord")
+	produceNotification = preload("res://ProduceNotification.tscn")
 	BPTileMap = BP.get_child(0)
 	InvTileMap = Inv.get_child(0)
 	EventTileMap = EV.get_child(0)
@@ -51,6 +54,12 @@ func _enter_tree() -> void:
 
 func setUpShape():
 	print("Placeholder")
+	
+func showProduceNotification():
+	add_child(produceNotification.instantiate())
+
+func getAmount():
+	return amount
 
 func _input(event) -> void:
 	if event.is_action_pressed("LeftClick"): #press mouse button 1 (left mouse button)

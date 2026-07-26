@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://d0gowqxon3by7"]
+
+[ext_resource type="Script" uid="uid://dauepa6eghmeq" path="res://Events/main_payment.gd" id="1_jfoia"]
+[ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_jfoia"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_jfoia"]
+
+[node name="take_money_Event" type="Area2D" unique_id=1065284898]
+script = ExtResource("1_jfoia")
+
+[node name="Timer" type="Timer" parent="." unique_id=1854402700]
+autostart = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1386922211]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray(0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 13, 0, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0, 14, 0, 2, 0, 0, 0, 3, 0, 0, 0, 0, 0, 15, 0, 2, 0, 0, 0)
+tile_set = ExtResource("2_jfoia")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=1477609293]
+scale = Vector2(2, 2)
+tile_set = ExtResource("2_jfoia")
+
+[node name="RemainingTime" type="Label" parent="." unique_id=1915216220]
+offset_left = 140.0
+offset_top = 15.0
+offset_right = 236.0
+offset_bottom = 47.0
+label_settings = ExtResource("3_jfoia")
+
+[node name="AmountToPay" type="Label" parent="." unique_id=166408511]
+offset_left = 21.0
+offset_top = 16.0
+offset_right = 109.0
+offset_bottom = 48.0
+label_settings = ExtResource("3_jfoia")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://i6aelv24w0lx"]
+
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="1_oe2ug"]
+[ext_resource type="Script" uid="uid://x7y0wr2yp7a0" path="res://produce_notification.gd" id="1_q5vxi"]
+
+[node name="ProduceNotification" type="Node2D" unique_id=2138161862]
+top_level = true
+script = ExtResource("1_q5vxi")
+
+[node name="Label" type="Label" parent="." unique_id=1409059981]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = ExtResource("1_oe2ug")
+
+[node name="Timer" type="Timer" parent="." unique_id=665092151]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

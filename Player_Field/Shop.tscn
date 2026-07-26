@@ -4,6 +4,12 @@
 [ext_resource type="Script" uid="uid://c3yayyxqd04qj" path="res://ShopArea.gd" id="2_3ibhi"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="3_258ac"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_c2ibq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_j4qnp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_fpfj3"]
+
 [node name="Shop" type="Node2D" unique_id=479038850]
 script = ExtResource("1_iqmp8")
 
@@ -31,6 +37,7 @@ offset_left = 184.0
 offset_top = 408.0
 offset_right = 264.0
 offset_bottom = 448.0
+label_settings = SubResource("LabelSettings_c2ibq")
 
 [node name="Slot2" type="Node2D" parent="." unique_id=977442060]
 script = ExtResource("2_3ibhi")
@@ -56,6 +63,7 @@ offset_left = 376.0
 offset_top = 409.0
 offset_right = 456.0
 offset_bottom = 448.0
+label_settings = SubResource("LabelSettings_j4qnp")
 
 [node name="Slot3" type="Node2D" parent="." unique_id=1318635752]
 script = ExtResource("2_3ibhi")
@@ -81,6 +89,7 @@ offset_left = 568.0
 offset_top = 408.0
 offset_right = 648.0
 offset_bottom = 448.0
+label_settings = SubResource("LabelSettings_fpfj3")
 
 [connection signal="pressed" from="Slot1/PurchaseButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Slot2/PurchaseButton" to="." method="_on_button_2_pressed"]

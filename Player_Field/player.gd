@@ -1,6 +1,7 @@
 extends Node
 
 var money
+var mainPayment = 1
 
 func _ready():
 	money = get_meta("Money")

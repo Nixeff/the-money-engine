@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://u7gbrmck5xi6"]
+
+[ext_resource type="FontFile" uid="uid://c7v30q6etmiaa" path="res://NixFontSherif.ttf" id="1_1nvk1"]
+
+[resource]
+font = ExtResource("1_1nvk1")
+font_size = 32

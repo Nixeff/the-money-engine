@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://b0apb01hew3wn" path="res://Events/mafia_event.gd" id="1_rtmps"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_ynvck"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_oxk3u"]
+
 [node name="MafiaEvent" type="Area2D" unique_id=1779727498]
 script = ExtResource("1_rtmps")
 
@@ -24,5 +26,6 @@ offset_left = 72.0
 offset_top = 16.0
 offset_right = 168.0
 offset_bottom = 48.0
+label_settings = SubResource("LabelSettings_oxk3u")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

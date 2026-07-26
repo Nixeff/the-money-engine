@@ -5,6 +5,7 @@ var spawntime = 10
 var curentEvent
 var grace = true
 const events = {1: preload("res://Events/IRSEvent.tscn"), 2: preload("res://Events/MadScientistsEvent.tscn"), 3: preload("res://Events/ThiefEvent.tscn"), 4: preload("res://Events/MafiaEvent.tscn")}
+const mainEvent = preload("res://Events/MainPayment.tscn")
 var shop
 
 func _ready() -> void:
@@ -25,7 +26,11 @@ func _on_timer_timeout() -> void:
 	spawntime -= 1
 
 func spawn_event(CID):
-	var new_event = events[CID].instantiate()
+	var new_event
+	if(str(CID).is_valid_float()):
+		new_event = events[CID].instantiate()
+	else:
+		new_event = CID.instantiate()
 	new_event.position = %Spawnpoint.position
 	%Spawnpoint.add_child(new_event)
 	if grace:
@@ -34,7 +39,8 @@ func spawn_event(CID):
 func acivateGrace():
 	if grace:
 		grace = false
-		gracetime = 30
+		gracetime = 20
+		spawn_event(mainEvent)
 	else:
 		grace = true
 		gracetime = 10

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cy1llb4sdcm4c" path="res://Events/Popup_event_window/mafia_popup.gd" id="1_0ng6n"]
 [ext_resource type="TileSet" uid="uid://crh80ivlkw7wk" path="res://Tilemaps/NewNewTileset.tres" id="2_mm73x"]
+[ext_resource type="LabelSettings" uid="uid://u7gbrmck5xi6" path="res://new_label_settings.tres" id="3_mm73x"]
 
 [node name="MafiaPopup" type="Popup" unique_id=421526490]
 oversampling_override = 1.0
@@ -24,6 +25,7 @@ offset_bottom = 69.0
 text = "The Godfather demands a
 component or we will
 stop your income for a time."
+label_settings = ExtResource("3_mm73x")
 
 [node name="TimeLabel" type="Label" parent="." unique_id=245432469]
 offset_left = 120.0
@@ -31,6 +33,7 @@ offset_top = 88.0
 offset_right = 130.0
 offset_bottom = 111.0
 text = "5"
+label_settings = ExtResource("3_mm73x")
 
 [node name="Timer" type="Timer" parent="." unique_id=1359482433]
 autostart = true
