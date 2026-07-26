@@ -17,9 +17,6 @@ func _ready() -> void:
 	time = 5
 	ComponentTimer.stop()
 
-func _on_visibility_changed() -> void:
-	visible = true
-
 func Activate(chosenComp):
 	ComponentTimer.start()
 	chosenComp.delete()
@@ -39,3 +36,6 @@ func _on_timer_timeout() -> void:
 			comp.changeActiveEvent(self)
 		EventBord.visible = false
 		queue_free()
+
+func _on_visibility_changed() -> void:
+	visible = true
